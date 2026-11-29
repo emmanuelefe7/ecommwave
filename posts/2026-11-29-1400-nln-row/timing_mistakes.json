@@ -1,0 +1,678 @@
+{
+ "dur": 28.87,
+ "engine": "kokoro",
+ "music": false,
+ "lines": [
+  {
+   "start": 0.25,
+   "end": 2.575,
+   "text": "Your product photos make your store look cheap.",
+   "wps": 3.62,
+   "words": [
+    {
+     "w": "Your",
+     "s": 0.25,
+     "e": 0.325,
+     "hl": false
+    },
+    {
+     "w": "product",
+     "s": 0.375,
+     "e": 0.7,
+     "hl": false
+    },
+    {
+     "w": "photos",
+     "s": 0.75,
+     "e": 1.175,
+     "hl": false
+    },
+    {
+     "w": "make",
+     "s": 1.225,
+     "e": 1.375,
+     "hl": false
+    },
+    {
+     "w": "your",
+     "s": 1.4,
+     "e": 1.475,
+     "hl": false
+    },
+    {
+     "w": "store",
+     "s": 1.525,
+     "e": 1.8,
+     "hl": false
+    },
+    {
+     "w": "look",
+     "s": 1.85,
+     "e": 2.0,
+     "hl": false
+    },
+    {
+     "w": "cheap.",
+     "s": 2.075,
+     "e": 2.46,
+     "hl": true
+    }
+   ],
+   "chapter": "THE MISTAKE",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 2.575,
+   "end": 4.275,
+   "text": "Look at this collection page.",
+   "wps": 3.66,
+   "words": [
+    {
+     "w": "Look",
+     "s": 2.875,
+     "e": 3.0,
+     "hl": false
+    },
+    {
+     "w": "at",
+     "s": 3.025,
+     "e": 3.075,
+     "hl": false
+    },
+    {
+     "w": "this",
+     "s": 3.1,
+     "e": 3.225,
+     "hl": false
+    },
+    {
+     "w": "collection",
+     "s": 3.275,
+     "e": 3.725,
+     "hl": false
+    },
+    {
+     "w": "page.",
+     "s": 3.775,
+     "e": 4.24,
+     "hl": false
+    }
+   ],
+   "chapter": "PICTURE THIS",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 4.275,
+   "end": 6.031,
+   "text": "One mug by a green window.",
+   "wps": 4.18,
+   "words": [
+    {
+     "w": "One",
+     "s": 4.575,
+     "e": 4.75,
+     "hl": false
+    },
+    {
+     "w": "mug",
+     "s": 4.8,
+     "e": 5.011,
+     "hl": false
+    },
+    {
+     "w": "by",
+     "s": 5.061,
+     "e": 5.186,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 5.211,
+     "e": 5.236,
+     "hl": false
+    },
+    {
+     "w": "green",
+     "s": 5.286,
+     "e": 5.561,
+     "hl": true
+    },
+    {
+     "w": "window.",
+     "s": 5.611,
+     "e": 6.011,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 6.031,
+   "end": 8.656,
+   "text": "One on a pink cloth. One in grey.",
+   "wps": 3.35,
+   "words": [
+    {
+     "w": "One",
+     "s": 6.136,
+     "e": 6.361,
+     "hl": false
+    },
+    {
+     "w": "on",
+     "s": 6.386,
+     "e": 6.461,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 6.486,
+     "e": 6.511,
+     "hl": false
+    },
+    {
+     "w": "pink",
+     "s": 6.586,
+     "e": 6.836,
+     "hl": true
+    },
+    {
+     "w": "cloth.",
+     "s": 6.911,
+     "e": 7.296,
+     "hl": true
+    },
+    {
+     "w": "One",
+     "s": 7.771,
+     "e": 7.946,
+     "hl": false
+    },
+    {
+     "w": "in",
+     "s": 7.996,
+     "e": 8.096,
+     "hl": false
+    },
+    {
+     "w": "grey.",
+     "s": 8.171,
+     "e": 8.521,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 8.656,
+   "end": 10.924,
+   "text": "Different light. Different sizes.",
+   "wps": 2.28,
+   "words": [
+    {
+     "w": "Different",
+     "s": 8.956,
+     "e": 9.206,
+     "hl": false
+    },
+    {
+     "w": "light.",
+     "s": 9.256,
+     "e": 9.506,
+     "hl": false
+    },
+    {
+     "w": "Different",
+     "s": 9.841,
+     "e": 10.116,
+     "hl": false
+    },
+    {
+     "w": "sizes.",
+     "s": 10.166,
+     "e": 10.709,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 10.924,
+   "end": 12.964,
+   "text": "Customers don't see great mugs.",
+   "wps": 3.08,
+   "words": [
+    {
+     "w": "Customers",
+     "s": 11.224,
+     "e": 11.724,
+     "hl": false
+    },
+    {
+     "w": "don't",
+     "s": 11.774,
+     "e": 11.949,
+     "hl": false
+    },
+    {
+     "w": "see",
+     "s": 11.999,
+     "e": 12.099,
+     "hl": false
+    },
+    {
+     "w": "great",
+     "s": 12.149,
+     "e": 12.424,
+     "hl": true
+    },
+    {
+     "w": "mugs.",
+     "s": 12.474,
+     "e": 12.849,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 12.964,
+   "end": 15.044,
+   "text": "They see a store that looks messy.",
+   "wps": 4.12,
+   "words": [
+    {
+     "w": "They",
+     "s": 13.264,
+     "e": 13.364,
+     "hl": false
+    },
+    {
+     "w": "see",
+     "s": 13.414,
+     "e": 13.539,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 13.564,
+     "e": 13.614,
+     "hl": false
+    },
+    {
+     "w": "store",
+     "s": 13.664,
+     "e": 13.93,
+     "hl": false
+    },
+    {
+     "w": "that",
+     "s": 13.98,
+     "e": 14.105,
+     "hl": false
+    },
+    {
+     "w": "looks",
+     "s": 14.155,
+     "e": 14.355,
+     "hl": false
+    },
+    {
+     "w": "messy.",
+     "s": 14.405,
+     "e": 14.964,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.7,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 15.744,
+   "end": 17.539,
+   "text": "Want to fix this? Here's how!",
+   "wps": 3.5,
+   "words": [
+    {
+     "w": "Want",
+     "s": 15.744,
+     "e": 15.919,
+     "hl": false
+    },
+    {
+     "w": "to",
+     "s": 15.944,
+     "e": 15.994,
+     "hl": false
+    },
+    {
+     "w": "fix",
+     "s": 16.069,
+     "e": 16.294,
+     "hl": false
+    },
+    {
+     "w": "this?",
+     "s": 16.344,
+     "e": 16.569,
+     "hl": false
+    },
+    {
+     "w": "Here's",
+     "s": 16.644,
+     "e": 16.894,
+     "hl": true
+    },
+    {
+     "w": "how!",
+     "s": 16.944,
+     "e": 17.459,
+     "hl": true
+    }
+   ],
+   "chapter": "THE FIX",
+   "hold": 0.5,
+   "loud": true,
+   "timing": "exact"
+  },
+  {
+   "start": 18.039,
+   "end": 20.109,
+   "text": "Use one background for every product.",
+   "wps": 2.93,
+   "words": [
+    {
+     "w": "Use",
+     "s": 18.039,
+     "e": 18.214,
+     "hl": false
+    },
+    {
+     "w": "one",
+     "s": 18.264,
+     "e": 18.439,
+     "hl": true
+    },
+    {
+     "w": "background",
+     "s": 18.489,
+     "e": 19.014,
+     "hl": true
+    },
+    {
+     "w": "for",
+     "s": 19.064,
+     "e": 19.164,
+     "hl": false
+    },
+    {
+     "w": "every",
+     "s": 19.214,
+     "e": 19.464,
+     "hl": false
+    },
+    {
+     "w": "product.",
+     "s": 19.514,
+     "e": 20.089,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 20.109,
+   "end": 23.686,
+   "text": "Same light. Same spacing. Same size.",
+   "wps": 1.82,
+   "words": [
+    {
+     "w": "Same",
+     "s": 20.214,
+     "e": 20.464,
+     "hl": false
+    },
+    {
+     "w": "light.",
+     "s": 20.514,
+     "e": 20.864,
+     "hl": false
+    },
+    {
+     "w": "Same",
+     "s": 21.359,
+     "e": 21.609,
+     "hl": false
+    },
+    {
+     "w": "spacing.",
+     "s": 21.684,
+     "e": 22.306,
+     "hl": false
+    },
+    {
+     "w": "Same",
+     "s": 22.806,
+     "e": 23.056,
+     "hl": true
+    },
+    {
+     "w": "size.",
+     "s": 23.131,
+     "e": 23.516,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 23.686,
+   "end": 25.856,
+   "text": "Now your store looks like a real brand.",
+   "wps": 4.32,
+   "words": [
+    {
+     "w": "Now",
+     "s": 23.986,
+     "e": 24.161,
+     "hl": false
+    },
+    {
+     "w": "your",
+     "s": 24.211,
+     "e": 24.286,
+     "hl": false
+    },
+    {
+     "w": "store",
+     "s": 24.336,
+     "e": 24.611,
+     "hl": false
+    },
+    {
+     "w": "looks",
+     "s": 24.661,
+     "e": 24.836,
+     "hl": false
+    },
+    {
+     "w": "like",
+     "s": 24.861,
+     "e": 25.011,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 25.036,
+     "e": 25.086,
+     "hl": false
+    },
+    {
+     "w": "real",
+     "s": 25.136,
+     "e": 25.386,
+     "hl": true
+    },
+    {
+     "w": "brand.",
+     "s": 25.436,
+     "e": 25.836,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 25.856,
+   "end": 28.266,
+   "text": "Want more orders? DM us GROWTH.",
+   "wps": 2.64,
+   "words": [
+    {
+     "w": "Want",
+     "s": 25.911,
+     "e": 26.086,
+     "hl": false
+    },
+    {
+     "w": "more",
+     "s": 26.136,
+     "e": 26.311,
+     "hl": false
+    },
+    {
+     "w": "orders?",
+     "s": 26.361,
+     "e": 26.761,
+     "hl": false
+    },
+    {
+     "w": "DM",
+     "s": 27.161,
+     "e": 27.427,
+     "hl": false
+    },
+    {
+     "w": "us",
+     "s": 27.452,
+     "e": 27.577,
+     "hl": false
+    },
+    {
+     "w": "GROWTH.",
+     "s": 27.627,
+     "e": 28.186,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.15,
+   "sfx": "swoosh",
+   "id": "Your"
+  },
+  {
+   "t": 2.075,
+   "sfx": "error",
+   "id": "cheap"
+  },
+  {
+   "t": 2.675,
+   "sfx": "whoosh",
+   "id": "Look"
+  },
+  {
+   "t": 5.286,
+   "sfx": "pop",
+   "id": "green"
+  },
+  {
+   "t": 6.586,
+   "sfx": "pop",
+   "id": "pink"
+  },
+  {
+   "t": 8.171,
+   "sfx": "pop",
+   "id": "grey"
+  },
+  {
+   "t": 10.166,
+   "sfx": "pop",
+   "id": "sizes"
+  },
+  {
+   "t": 11.224,
+   "sfx": "swoosh",
+   "id": "Customers"
+  },
+  {
+   "t": 14.405,
+   "sfx": "error",
+   "id": "messy"
+  },
+  {
+   "t": 15.744,
+   "sfx": "whoosh",
+   "id": "Want"
+  },
+  {
+   "t": 16.944,
+   "sfx": "ding",
+   "id": "how"
+  },
+  {
+   "t": 18.489,
+   "sfx": "swoosh",
+   "id": "background"
+  },
+  {
+   "t": 23.131,
+   "sfx": "pop",
+   "id": "size"
+  },
+  {
+   "t": 25.436,
+   "sfx": "ding",
+   "id": "brand"
+  },
+  {
+   "t": 27.627,
+   "sfx": "pop",
+   "id": "GROWTH"
+  }
+ ]
+}

@@ -1,0 +1,703 @@
+{
+ "dur": 27.49,
+ "engine": "kokoro",
+ "music": false,
+ "lines": [
+  {
+   "start": 0.25,
+   "end": 1.911,
+   "text": "Your box can sell the next order.",
+   "wps": 4.27,
+   "words": [
+    {
+     "w": "Your",
+     "s": 0.25,
+     "e": 0.35,
+     "hl": false
+    },
+    {
+     "w": "box",
+     "s": 0.4,
+     "e": 0.666,
+     "hl": false
+    },
+    {
+     "w": "can",
+     "s": 0.716,
+     "e": 0.841,
+     "hl": false
+    },
+    {
+     "w": "sell",
+     "s": 0.916,
+     "e": 1.116,
+     "hl": false
+    },
+    {
+     "w": "the",
+     "s": 1.166,
+     "e": 1.216,
+     "hl": false
+    },
+    {
+     "w": "next",
+     "s": 1.266,
+     "e": 1.516,
+     "hl": true
+    },
+    {
+     "w": "order.",
+     "s": 1.566,
+     "e": 1.891,
+     "hl": true
+    }
+   ],
+   "chapter": "THE IDEA",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 1.911,
+   "end": 3.792,
+   "text": "Most orders arrive like this.",
+   "wps": 3.17,
+   "words": [
+    {
+     "w": "Most",
+     "s": 2.016,
+     "e": 2.291,
+     "hl": false
+    },
+    {
+     "w": "orders",
+     "s": 2.341,
+     "e": 2.666,
+     "hl": false
+    },
+    {
+     "w": "arrive",
+     "s": 2.716,
+     "e": 3.036,
+     "hl": false
+    },
+    {
+     "w": "like",
+     "s": 3.061,
+     "e": 3.236,
+     "hl": false
+    },
+    {
+     "w": "this.",
+     "s": 3.286,
+     "e": 3.592,
+     "hl": false
+    }
+   ],
+   "chapter": "PICTURE THIS",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 3.792,
+   "end": 6.423,
+   "text": "One product. Some paper. Nothing else.",
+   "wps": 2.75,
+   "words": [
+    {
+     "w": "One",
+     "s": 4.092,
+     "e": 4.267,
+     "hl": false
+    },
+    {
+     "w": "product.",
+     "s": 4.342,
+     "e": 4.817,
+     "hl": false
+    },
+    {
+     "w": "Some",
+     "s": 4.917,
+     "e": 5.067,
+     "hl": false
+    },
+    {
+     "w": "paper.",
+     "s": 5.117,
+     "e": 5.517,
+     "hl": false
+    },
+    {
+     "w": "Nothing",
+     "s": 5.617,
+     "e": 5.917,
+     "hl": true
+    },
+    {
+     "w": "else.",
+     "s": 5.967,
+     "e": 6.273,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 6.423,
+   "end": 7.948,
+   "text": "The customer is happy.",
+   "wps": 3.6,
+   "words": [
+    {
+     "w": "The",
+     "s": 6.723,
+     "e": 6.773,
+     "hl": false
+    },
+    {
+     "w": "customer",
+     "s": 6.823,
+     "e": 7.248,
+     "hl": false
+    },
+    {
+     "w": "is",
+     "s": 7.298,
+     "e": 7.398,
+     "hl": false
+    },
+    {
+     "w": "happy.",
+     "s": 7.448,
+     "e": 7.833,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 7.948,
+   "end": 10.286,
+   "text": "But next week, they forget your store.",
+   "wps": 3.57,
+   "words": [
+    {
+     "w": "But",
+     "s": 8.248,
+     "e": 8.348,
+     "hl": false
+    },
+    {
+     "w": "next",
+     "s": 8.373,
+     "e": 8.623,
+     "hl": false
+    },
+    {
+     "w": "week,",
+     "s": 8.673,
+     "e": 8.873,
+     "hl": false
+    },
+    {
+     "w": "they",
+     "s": 9.043,
+     "e": 9.118,
+     "hl": false
+    },
+    {
+     "w": "forget",
+     "s": 9.168,
+     "e": 9.468,
+     "hl": true
+    },
+    {
+     "w": "your",
+     "s": 9.493,
+     "e": 9.568,
+     "hl": true
+    },
+    {
+     "w": "store.",
+     "s": 9.618,
+     "e": 10.206,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.7,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 10.986,
+   "end": 12.781,
+   "text": "Want to fix this? Here's how!",
+   "wps": 3.5,
+   "words": [
+    {
+     "w": "Want",
+     "s": 10.986,
+     "e": 11.161,
+     "hl": false
+    },
+    {
+     "w": "to",
+     "s": 11.186,
+     "e": 11.236,
+     "hl": false
+    },
+    {
+     "w": "fix",
+     "s": 11.311,
+     "e": 11.536,
+     "hl": false
+    },
+    {
+     "w": "this?",
+     "s": 11.586,
+     "e": 11.811,
+     "hl": false
+    },
+    {
+     "w": "Here's",
+     "s": 11.886,
+     "e": 12.136,
+     "hl": true
+    },
+    {
+     "w": "how!",
+     "s": 12.186,
+     "e": 12.701,
+     "hl": true
+    }
+   ],
+   "chapter": "THE FIX",
+   "hold": 0.5,
+   "loud": true,
+   "timing": "exact"
+  },
+  {
+   "start": 13.281,
+   "end": 15.092,
+   "text": "Put a small card in every box.",
+   "wps": 4.31,
+   "words": [
+    {
+     "w": "Put",
+     "s": 13.281,
+     "e": 13.381,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 13.406,
+     "e": 13.431,
+     "hl": false
+    },
+    {
+     "w": "small",
+     "s": 13.481,
+     "e": 13.756,
+     "hl": false
+    },
+    {
+     "w": "card",
+     "s": 13.831,
+     "e": 14.097,
+     "hl": true
+    },
+    {
+     "w": "in",
+     "s": 14.122,
+     "e": 14.172,
+     "hl": false
+    },
+    {
+     "w": "every",
+     "s": 14.222,
+     "e": 14.472,
+     "hl": false
+    },
+    {
+     "w": "box.",
+     "s": 14.522,
+     "e": 14.907,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 15.092,
+   "end": 17.347,
+   "text": "First, say thank you, with their name.",
+   "wps": 3.98,
+   "words": [
+    {
+     "w": "First,",
+     "s": 15.392,
+     "e": 15.667,
+     "hl": false
+    },
+    {
+     "w": "say",
+     "s": 15.742,
+     "e": 15.917,
+     "hl": false
+    },
+    {
+     "w": "thank",
+     "s": 15.992,
+     "e": 16.217,
+     "hl": true
+    },
+    {
+     "w": "you,",
+     "s": 16.267,
+     "e": 16.392,
+     "hl": true
+    },
+    {
+     "w": "with",
+     "s": 16.442,
+     "e": 16.542,
+     "hl": false
+    },
+    {
+     "w": "their",
+     "s": 16.592,
+     "e": 16.717,
+     "hl": false
+    },
+    {
+     "w": "name.",
+     "s": 16.767,
+     "e": 17.152,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 17.347,
+   "end": 19.988,
+   "text": "Then, how to use it, in three short tips.",
+   "wps": 4.24,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 17.647,
+     "e": 17.822,
+     "hl": false
+    },
+    {
+     "w": "how",
+     "s": 17.897,
+     "e": 18.047,
+     "hl": true
+    },
+    {
+     "w": "to",
+     "s": 18.097,
+     "e": 18.172,
+     "hl": true
+    },
+    {
+     "w": "use",
+     "s": 18.222,
+     "e": 18.433,
+     "hl": true
+    },
+    {
+     "w": "it,",
+     "s": 18.483,
+     "e": 18.558,
+     "hl": true
+    },
+    {
+     "w": "in",
+     "s": 18.633,
+     "e": 18.733,
+     "hl": false
+    },
+    {
+     "w": "three",
+     "s": 18.808,
+     "e": 19.008,
+     "hl": false
+    },
+    {
+     "w": "short",
+     "s": 19.083,
+     "e": 19.333,
+     "hl": false
+    },
+    {
+     "w": "tips.",
+     "s": 19.383,
+     "e": 19.768,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 19.988,
+   "end": 22.114,
+   "text": "Last, give them a reason to come back.",
+   "wps": 4.43,
+   "words": [
+    {
+     "w": "Last,",
+     "s": 20.288,
+     "e": 20.554,
+     "hl": false
+    },
+    {
+     "w": "give",
+     "s": 20.769,
+     "e": 20.894,
+     "hl": false
+    },
+    {
+     "w": "them",
+     "s": 20.919,
+     "e": 21.019,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 21.044,
+     "e": 21.069,
+     "hl": false
+    },
+    {
+     "w": "reason",
+     "s": 21.119,
+     "e": 21.444,
+     "hl": true
+    },
+    {
+     "w": "to",
+     "s": 21.494,
+     "e": 21.544,
+     "hl": true
+    },
+    {
+     "w": "come",
+     "s": 21.594,
+     "e": 21.769,
+     "hl": true
+    },
+    {
+     "w": "back.",
+     "s": 21.819,
+     "e": 22.094,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 22.114,
+   "end": 23.914,
+   "text": "Like free shipping on their next order.",
+   "wps": 4.06,
+   "words": [
+    {
+     "w": "Like",
+     "s": 22.169,
+     "e": 22.344,
+     "hl": false
+    },
+    {
+     "w": "free",
+     "s": 22.419,
+     "e": 22.594,
+     "hl": false
+    },
+    {
+     "w": "shipping",
+     "s": 22.669,
+     "e": 22.969,
+     "hl": false
+    },
+    {
+     "w": "on",
+     "s": 22.994,
+     "e": 23.069,
+     "hl": false
+    },
+    {
+     "w": "their",
+     "s": 23.094,
+     "e": 23.194,
+     "hl": false
+    },
+    {
+     "w": "next",
+     "s": 23.244,
+     "e": 23.494,
+     "hl": true
+    },
+    {
+     "w": "order.",
+     "s": 23.544,
+     "e": 23.894,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 23.914,
+   "end": 26.889,
+   "text": "Want more repeat customers? DM us GROWTH.",
+   "wps": 2.49,
+   "words": [
+    {
+     "w": "Want",
+     "s": 23.994,
+     "e": 24.144,
+     "hl": false
+    },
+    {
+     "w": "more",
+     "s": 24.169,
+     "e": 24.294,
+     "hl": false
+    },
+    {
+     "w": "repeat",
+     "s": 24.344,
+     "e": 24.664,
+     "hl": false
+    },
+    {
+     "w": "customers?",
+     "s": 24.714,
+     "e": 25.289,
+     "hl": false
+    },
+    {
+     "w": "DM",
+     "s": 25.784,
+     "e": 26.05,
+     "hl": false
+    },
+    {
+     "w": "us",
+     "s": 26.075,
+     "e": 26.2,
+     "hl": false
+    },
+    {
+     "w": "GROWTH.",
+     "s": 26.25,
+     "e": 26.809,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.15,
+   "sfx": "swoosh",
+   "id": "Your"
+  },
+  {
+   "t": 1.266,
+   "sfx": "pop",
+   "id": "next"
+  },
+  {
+   "t": 1.816,
+   "sfx": "whoosh",
+   "id": "Most"
+  },
+  {
+   "t": 4.342,
+   "sfx": "pop",
+   "id": "product"
+  },
+  {
+   "t": 5.117,
+   "sfx": "pop",
+   "id": "paper"
+  },
+  {
+   "t": 9.168,
+   "sfx": "error",
+   "id": "forget"
+  },
+  {
+   "t": 10.986,
+   "sfx": "whoosh",
+   "id": "Want"
+  },
+  {
+   "t": 12.186,
+   "sfx": "ding",
+   "id": "how"
+  },
+  {
+   "t": 13.831,
+   "sfx": "swoosh",
+   "id": "card"
+  },
+  {
+   "t": 15.992,
+   "sfx": "pop",
+   "id": "thank"
+  },
+  {
+   "t": 18.222,
+   "sfx": "pop",
+   "id": "use"
+  },
+  {
+   "t": 21.119,
+   "sfx": "pop",
+   "id": "reason"
+  },
+  {
+   "t": 23.244,
+   "sfx": "ding",
+   "id": "next"
+  },
+  {
+   "t": 26.25,
+   "sfx": "pop",
+   "id": "GROWTH"
+  }
+ ]
+}

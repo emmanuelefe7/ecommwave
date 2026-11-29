@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../light.css"><script src="../light.js"></script>
+<!-- LIGHT single (N-L-N middle): a shipping page customers trust. NEW layout: kicker + 2 staggered slabs + micon,
+     one wide realistic browser window of the NOVA shipping page (real packing photo in its banner) with 4 clear rows,
+     each row marked by a navy number badge on the left edge. -->
+<style>
+.br{position:absolute;left:110px;top:470px;width:860px;border-radius:26px;background:#fff;overflow:hidden;box-shadow:0 50px 100px rgba(21,42,89,.25),0 0 0 1px rgba(21,42,89,.06);font-family:Inter;color:#0f172a}
+.bh{height:54px;background:#f1f4f9;display:flex;align-items:center;gap:10px;padding:0 22px;border-bottom:1px solid #e5eaf2}
+.bh i{width:13px;height:13px;border-radius:50%;display:inline-block}
+.url{margin-left:18px;flex:1;height:34px;border-radius:10px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;gap:8px;padding:0 14px;font:500 17px Inter;color:#64748b}
+.nav{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 34px;border-bottom:1px solid #eef1f5}
+.nav b{font:800 22px "Inter Display";letter-spacing:.12em;color:#0f1f4d}
+.nav span{font:500 17px Inter;color:#475569;margin-left:26px}
+.ban{display:flex;align-items:center;justify-content:space-between;padding:26px 34px 18px}
+.ban h2{font:800 40px "Inter Display";letter-spacing:-.025em}
+.ban p{font:500 19px Inter;color:#64748b;margin-top:6px}
+.ban img{width:220px;height:124px;object-fit:cover;border-radius:16px}
+.row{display:flex;align-items:center;gap:22px;margin:0 34px;padding:19px 0;border-top:1px solid #eef1f5}
+.row .ic{width:56px;height:56px;border-radius:16px;background:#eef3fb;display:grid;place-items:center;flex:none}
+.row b{display:block;font:700 25px Inter;color:#0f172a}
+.row span{display:block;font:500 21px/1.35 Inter;color:#475569;margin-top:3px}
+.row span em{font-style:normal;font-weight:700;color:#0f172a}
+.badge{position:absolute;left:66px;width:62px;height:62px;border-radius:50%;background:var(--lnavy);color:#fff;font:800 27px "Inter Display";display:grid;place-items:center;box-shadow:0 0 0 7px var(--lmint),0 14px 26px rgba(21,42,89,.3)}
+.ft{height:30px}
+</style></head><body>
+<section class="s lt" id="s1">
+  <div class="ring m" style="right:-70px;top:110px;width:170px;height:170px;border-width:26px"></div>
+  <div class="ring g" style="left:-80px;top:330px;width:140px;height:140px;border-width:22px"></div>
+  <div class="ring g" style="right:-90px;top:1080px;width:170px;height:170px;border-width:26px;filter:blur(1.5px)"></div>
+  <div class="dots" style="left:30px;top:1090px;height:120px"></div>
+  <div class="abs kick" style="left:80px;top:116px">Customers hunting for shipping info?</div>
+  <div class="slab" style="left:62px;top:192px">One clear</div>
+  <div class="slab sm" style="left:230px;top:318px">shipping page</div>
+  <div class="micon" style="left:810px;top:208px">i:truck</div>
+  <div class="br">
+    <div class="bh"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+      <div class="url"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2.4"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>yourstore.com/pages/shipping</div></div>
+    <div class="nav"><b>NOVA</b><div><span>Shop</span><span>Shipping</span><span>Contact</span></div></div>
+    <div class="ban"><div><h2>Shipping &amp; delivery</h2><p>Everything you need to know before you order.</p></div><img src="../assets/photos/hands_packing_order_box.jpg"></div>
+    <div class="row" id="r1"><div class="ic">i:clock</div><div><b>Delivery times</b><span>US <em>3–5 business days</em> · Canada 5–8 · Worldwide 7–14</span></div></div>
+    <div class="row" id="r2"><div class="ic">i:truck</div><div><b>Shipping costs</b><span><em>Free over $50</em> · $4.95 on smaller orders</span></div></div>
+    <div class="row" id="r3"><div class="ic">i:target</div><div><b>Where we ship</b><span>US, Canada, UK, EU and Australia</span></div></div>
+    <div class="row" id="r4"><div class="ic">i:mail</div><div><b>If your order is late</b><span>Message us. <em>We reply within 24 hours</em> and make it right.</span></div></div>
+    <div class="ft"></div>
+  </div>
+  <div class="badge" id="b1">1</div><div class="badge" id="b2">2</div><div class="badge" id="b3">3</div><div class="badge" id="b4">4</div>
+  <div class="foot"><img src="../assets/logo_navy.png"><span>ecommwave.org</span></div>
+</section>
+<script>lightIcons();
+const br=document.querySelector('.br');
+[1,2,3,4].forEach(i=>{const r=document.getElementById('r'+i),b=document.getElementById('b'+i);b.style.top=(br.offsetTop+r.offsetTop+r.offsetHeight/2-31)+'px';});
+</script>
+</body></html>

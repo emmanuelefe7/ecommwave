@@ -1,0 +1,124 @@
+{
+ "engine": "kokoro",
+ "voice": "am_puck",
+ "music": false,
+ "lang": "en-us",
+ "lines": [
+  {
+   "text": "Your box can sell the *next order.*",
+   "chapter": "THE IDEA"
+  },
+  {
+   "text": "Most orders arrive like this.",
+   "chapter": "PICTURE THIS"
+  },
+  {
+   "text": "One product. Some paper. *Nothing else.*"
+  },
+  {
+   "text": "The customer is happy."
+  },
+  {
+   "text": "But next week, they *forget your store.*",
+   "hold": 0.7
+  },
+  {
+   "text": "Want to fix this? *Here's how!*",
+   "chapter": "THE FIX",
+   "loud": true,
+   "hold": 0.5
+  },
+  {
+   "text": "Put a small *card* in every box."
+  },
+  {
+   "text": "First, say *thank you,* with their name."
+  },
+  {
+   "text": "Then, *how to use it,* in three short tips."
+  },
+  {
+   "text": "Last, give them a *reason to come back.*"
+  },
+  {
+   "text": "Like free shipping on their *next order.*"
+  },
+  {
+   "text": "Want more repeat customers? DM us *GROWTH.*"
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "swoosh",
+   "line": 0,
+   "word": "Your",
+   "offset": -0.1
+  },
+  {
+   "sfx": "pop",
+   "line": 0,
+   "word": "next"
+  },
+  {
+   "sfx": "whoosh",
+   "line": 1,
+   "word": "Most",
+   "offset": -0.2
+  },
+  {
+   "sfx": "pop",
+   "line": 2,
+   "word": "product"
+  },
+  {
+   "sfx": "pop",
+   "line": 2,
+   "word": "paper"
+  },
+  {
+   "sfx": "error",
+   "line": 4,
+   "word": "forget"
+  },
+  {
+   "sfx": "whoosh",
+   "line": 5,
+   "word": "Want"
+  },
+  {
+   "sfx": "ding",
+   "line": 5,
+   "word": "how"
+  },
+  {
+   "sfx": "swoosh",
+   "line": 6,
+   "word": "card"
+  },
+  {
+   "sfx": "pop",
+   "line": 7,
+   "word": "thank"
+  },
+  {
+   "sfx": "pop",
+   "line": 8,
+   "word": "use"
+  },
+  {
+   "sfx": "pop",
+   "line": 9,
+   "word": "reason"
+  },
+  {
+   "sfx": "ding",
+   "line": 10,
+   "word": "next"
+  },
+  {
+   "sfx": "pop",
+   "line": 11,
+   "word": "GROWTH"
+  }
+ ]
+}

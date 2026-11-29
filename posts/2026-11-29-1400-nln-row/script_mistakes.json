@@ -1,0 +1,32 @@
+{"engine":"kokoro","voice":"am_puck","music":false,"lang":"en-us",
+"lines":[
+ {"text":"Your product photos make your store look *cheap.*","chapter":"THE MISTAKE"},
+ {"text":"Look at this collection page.","chapter":"PICTURE THIS"},
+ {"text":"One mug by a *green window.*"},
+ {"text":"One on a *pink cloth.* One in grey."},
+ {"text":"Different light. Different *sizes.*"},
+ {"text":"Customers don't see *great mugs.*"},
+ {"text":"They see a store that looks *messy.*","hold":0.7},
+ {"text":"Want to fix this? *Here's how!*","chapter":"THE FIX","loud":true,"hold":0.5},
+ {"text":"Use *one background* for every product."},
+ {"text":"Same light. Same spacing. *Same size.*"},
+ {"text":"Now your store looks like a *real brand.*"},
+ {"text":"Want more orders? DM us *GROWTH.*"}
+],
+"cues":[
+ {"sfx":"swoosh","line":0,"word":"Your","offset":-0.1},
+ {"sfx":"error","line":0,"word":"cheap"},
+ {"sfx":"whoosh","line":1,"word":"Look","offset":-0.2},
+ {"sfx":"pop","line":2,"word":"green"},
+ {"sfx":"pop","line":3,"word":"pink"},
+ {"sfx":"pop","line":3,"word":"grey"},
+ {"sfx":"pop","line":4,"word":"sizes"},
+ {"sfx":"swoosh","line":5,"word":"Customers"},
+ {"sfx":"error","line":6,"word":"messy"},
+ {"sfx":"whoosh","line":7,"word":"Want"},
+ {"sfx":"ding","line":7,"word":"how"},
+ {"sfx":"swoosh","line":8,"word":"background"},
+ {"sfx":"pop","line":9,"word":"size"},
+ {"sfx":"ding","line":10,"word":"brand"},
+ {"sfx":"pop","line":11,"word":"GROWTH"}
+]}

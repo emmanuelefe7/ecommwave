@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../common.css">
+<script src="../common.js"></script>
+<script src="vo_g/timing.js"></script>
+<script src="../reel.js"></script>
+<!-- NAVY Reel (N-L-N LEFT, growth): fake countdown timers that reset. REEL STYLE: word-synced captions, cues on words
+     (RL.W), chapter pills, fix bridge, one continuous camera on a realistic NOVA phone with a REAL product photo,
+     handwritten asides, voice + sfx, no music. -->
+<style>
+@font-face{font-family:"Hand";src:url(../fonts/hand.woff2) format("woff2")}
+:root{--ink:#0d1b3e;--mint:#34d5a0;--bad:#ff6b7a}
+body{background:#0a1a47}
+#stage{background:radial-gradient(760px 640px at 50% 42%,rgba(52,213,160,.16) 0%,rgba(52,213,160,0) 70%),radial-gradient(900px 700px at 100% 0%,#145466 0%,rgba(20,84,102,0) 70%),radial-gradient(800px 700px at 0% 100%,#11306b 0%,rgba(17,48,107,0) 70%),#0a1a47}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.6px,transparent 1.7px);background-size:36px 36px}
+.wave{position:absolute;left:0;width:1080px;opacity:.55}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 760px}
+.phone{position:absolute;left:540px;top:760px;width:370px;height:760px;margin:-380px 0 0 -185px;border-radius:58px;background:#0b1020;padding:12px;
+  box-shadow:0 50px 100px rgba(0,0,0,.45),0 0 0 2px #33406a,inset 0 0 0 2px #2b3448}
+.scr{position:relative;width:100%;height:100%;border-radius:47px;overflow:hidden;background:#fff;font-family:Inter;color:#0f172a}
+.isl{position:absolute;left:50%;top:11px;width:96px;height:28px;border-radius:16px;background:#000;transform:translateX(-50%);z-index:9}
+.view{position:absolute;inset:0;background:#fff}
+.sb{height:46px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 30px 4px;font:600 15px Inter}
+.bar{height:38px;display:flex;align-items:center;justify-content:center;gap:8px;font:800 13.5px Inter;letter-spacing:.06em;color:#fff;background:#e5484d}
+.bar b{font:800 15px "Inter Display";letter-spacing:.04em;background:rgba(0,0,0,.18);padding:3px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.bar.ok{background:#0f1f4d;letter-spacing:.02em;font-size:13px}
+.bar.ok i{width:9px;height:9px;border-radius:50%;background:#34d5a0;display:inline-block}
+.nv{height:46px;display:flex;align-items:center;justify-content:center;font:800 19px "Inter Display";letter-spacing:.08em;color:#0f1f4d;position:relative}
+.nv .mi{position:absolute;left:20px;top:15px;width:20px;height:14px;border-top:2.5px solid #0f1f4d;border-bottom:2.5px solid #0f1f4d}
+.nv .mi:after{content:"";position:absolute;left:0;right:0;top:3.5px;border-top:2.5px solid #0f1f4d}
+.nv .bag{position:absolute;right:20px;top:12px;width:20px;height:22px}
+.pimg{margin:0 14px;height:200px;border-radius:18px;background:#e9e0d4;overflow:hidden;position:relative}
+.pimg img{position:absolute;right:-110px;top:-6px;height:212px}
+.pi{padding:14px 18px 0}
+.t1 b{font:800 23px "Inter Display";letter-spacing:-.02em}
+.st{font:500 13px Inter;color:#64748b;margin-top:4px}.st i{color:#f5b301;font-style:normal;letter-spacing:1px}
+.pr{display:flex;align-items:baseline;gap:10px;margin-top:10px}
+.pr .now{font:800 26px "Inter Display";color:#e5484d}.pr s{font:600 17px Inter;color:#94a3b8}
+.pr .tag{font:800 12px Inter;color:#fff;background:#e5484d;border-radius:6px;padding:4px 7px;letter-spacing:.04em}
+.ends{margin-top:12px;border-radius:12px;padding:10px 12px;background:#f0fbf6;border:1.5px solid #bfe9d6;font:600 13.5px/1.35 Inter;color:#0f5c43;display:flex;gap:9px;align-items:center}
+.lb{font:700 13px Inter;margin-top:14px;color:#334155}
+.sz{display:flex;gap:8px;margin-top:8px}.sz div{width:52px;height:40px;border-radius:10px;border:1.5px solid #cbd5e1;display:grid;place-items:center;font:700 14px Inter}
+.sz div.on{border-color:#0f1f4d;background:#0f1f4d;color:#fff}
+.btn{position:absolute;left:18px;right:18px;bottom:24px;height:56px;border-radius:16px;background:#0f1f4d;color:#fff;display:flex;align-items:center;justify-content:center;font:700 17px Inter;z-index:3}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:8;pointer-events:none}
+/* overlays */
+.pin{position:absolute;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font:700 24px Inter;padding:10px 20px 10px 10px;border-radius:999px;box-shadow:0 16px 34px rgba(0,0,0,.3);white-space:nowrap}
+.pin .d{width:26px;height:26px;border-radius:50%;background:#0ea472;box-shadow:0 0 0 5px rgba(14,164,114,.22)}
+.pin.bad .d{background:#e5484d;box-shadow:0 0 0 5px rgba(229,72,77,.2)}
+.pin.cal .d{background:#0f1f4d;box-shadow:0 0 0 5px rgba(15,31,77,.18)}
+.hbox{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:20}
+#chap{position:absolute;left:50%;top:190px;background:#fff;color:#0a1a47;font:800 22px Inter;letter-spacing:.16em;padding:12px 24px;border-radius:999px;transform-origin:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#cap{position:absolute;left:70px;right:70px;top:1335px;text-align:center;font:800 64px/1.12 "Inter Display";letter-spacing:-.035em;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+#cap .rw{display:inline-block;will-change:transform,opacity,filter}
+#cap .hl{color:var(--mint)}
+.hand{position:absolute;font:700 54px Hand;color:var(--mint);white-space:nowrap}
+.bridge{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,26,71,.82);opacity:0;z-index:50}
+.bridge .bt{font:900 96px/1.05 "Inter Display";letter-spacing:-.04em;color:#fff;text-align:center;padding:0 90px}
+.bridge .bw{display:inline-block}.bridge .hl{color:#34d5a0}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;opacity:0;padding-bottom:180px}
+.cta{background:var(--mint);color:#0a1a47;font:800 50px "Inter Display";letter-spacing:-.02em;padding:24px 28px 24px 50px;border-radius:999px;display:inline-flex;align-items:center;gap:26px;box-shadow:0 24px 50px rgba(52,213,160,.3)}
+.cta i{width:70px;height:70px;border-radius:50%;background:#0a1a47;display:grid;place-items:center}
+
+
+.photo{position:absolute;left:90px;top:250px;width:900px;height:600px;border-radius:36px;overflow:hidden;box-shadow:0 50px 100px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.08)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.ins{position:absolute;left:380px;top:560px;width:460px;height:640px;border-radius:10px;background:linear-gradient(160deg,#fffdf8 0%,#f7f2e8 100%);
+  box-shadow:0 2px 2px rgba(0,0,0,.08),0 30px 60px rgba(0,0,0,.42),0 70px 120px rgba(0,0,0,.25);padding:34px 38px;color:#14254f;font-family:Inter;transform-origin:50% 50%;overflow:hidden}
+.ins:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .32 0 0 0 .09 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");opacity:.9;pointer-events:none}
+.ins .lg{font:800 20px "Inter Display";letter-spacing:.22em;color:#14254f;text-align:center}
+.ins .ty{font:700 76px/1 Hand;color:#152a59;text-align:center;margin-top:22px}
+.ins .sub{font:500 18px/1.4 Inter;color:#5b6b86;text-align:center;margin-top:12px}
+.ins .hr{height:1px;background:#e3dccd;margin:22px 0 18px}
+.ins .lb{font:800 15px Inter;letter-spacing:.18em;color:#0ea472}
+.ins .tp{display:flex;gap:14px;align-items:center;margin-top:13px;font:600 21px Inter;color:#14254f}
+.ins .tp i{width:34px;height:34px;border-radius:50%;background:#152a59;color:#fff;font:800 16px Inter;font-style:normal;display:grid;place-items:center;flex:none}
+.ins .of{margin-top:24px;border:2px dashed #34b88a;border-radius:16px;padding:16px 18px;text-align:center;background:rgba(52,213,160,.08)}
+.ins .of b{display:block;font:800 25px "Inter Display";letter-spacing:-.01em;color:#14254f}
+.ins .of span{display:block;font:600 16px Inter;color:#5b6b86;margin-top:6px}.ins .of span em{font-style:normal;font-weight:800;color:#14254f;letter-spacing:.08em}
+.noti{position:absolute;left:150px;top:900px;width:780px;border-radius:30px;background:rgba(245,247,252,.96);box-shadow:0 30px 70px rgba(0,0,0,.4);display:flex;gap:20px;align-items:center;padding:22px 26px;font-family:Inter;color:#0f172a}
+.noti .ap{width:64px;height:64px;border-radius:16px;background:#0f1f4d;color:#fff;font:800 15px "Inter Display";letter-spacing:.1em;display:grid;place-items:center;flex:none}
+.noti b{font:700 24px Inter;display:block}.noti span{font:500 21px Inter;color:#475569;display:block;margin-top:3px}
+.noti small{position:absolute;right:26px;top:22px;font:500 18px Inter;color:#94a3b8}
+.mbox{position:absolute;border:5px solid #34d5a0;border-radius:16px;box-shadow:0 0 0 6px rgba(52,213,160,.18);opacity:0}
+</style></head><body>
+<div id="stage"><div class="dots"></div>
+  <svg class="wave" style="top:1560px" height="260" viewBox="0 0 1080 260"><path d="M-20 150 C 200 60, 380 230, 600 140 S 960 60, 1100 120" fill="none" stroke="#34d5a0" stroke-width="3"/><path d="M-20 190 C 220 100, 400 260, 620 175 S 980 100, 1100 160" fill="none" stroke="#34d5a0" stroke-opacity=".45" stroke-width="2"/></svg>
+  <div id="wclip" style="position:absolute;inset:0;-webkit-mask-image:linear-gradient(#000 0,#000 1240px,transparent 1310px)"><div id="world">
+    <div class="photo" id="photo"><img src="../assets/photos/hands_packing_box_paper.jpg"></div>
+    <div class="ins" id="ins">
+      <div class="lg">NOVA</div>
+      <div class="ty" id="iTy">Thanks, Sam!</div>
+      <div class="sub" id="iSub">Your mug was packed by hand,<br>just for you.</div>
+      <div class="hr"></div>
+      <div id="iTips"><div class="lb">HOW TO USE IT</div>
+        <div class="tp" id="tp0"><i>1</i>Wash before the first use</div>
+        <div class="tp" id="tp1"><i>2</i>Top rack of the dishwasher</div>
+        <div class="tp" id="tp2"><i>3</i>Keep it out of the oven</div></div>
+      <div class="of" id="iOf"><b>Your next order ships free</b><span>Use code <em>THANKS</em> at checkout</span></div>
+    </div>
+    <div class="mbox" id="bTy"></div><div class="mbox" id="bTips"></div><div class="mbox" id="bOf"></div>
+    <div class="pin cal" id="pProd"><span class="d"></span>Product</div>
+    <div class="pin cal" id="pPaper"><span class="d"></span>Paper</div>
+    <div class="pin bad" id="pNothing"><span class="d"></span>Nothing else</div>
+    <div class="pin" id="pCard"><span class="d"></span>Small card</div>
+  </div></div>
+  <div class="noti" id="noti"><div class="ap">NOVA</div><div><b id="nT">Delivered</b><span id="nS">Your NOVA order is at your door.</span></div><small id="nTm">now</small></div>
+  <div class="hand" id="hForgot" style="left:560px;top:700px;color:#ff6b7a;font-size:64px;transform:rotate(-6deg)">“NOVA? who?”</div>
+  <div class="hand" id="hName" style="left:70px;top:470px;font-size:56px;transform:rotate(-8deg)">their name</div>
+  <div class="hand" id="hTwo" style="left:640px;top:1060px;font-size:58px;transform:rotate(-6deg)">order #2</div>
+  <div id="chap"></div>
+  <div id="cap"></div>
+  <div class="bridge" id="bridge"></div>
+  <div id="end">
+    <img src="../assets/logo_white.png" style="height:58px">
+    <div style="font:900 100px/1 'Inter Display';letter-spacing:-.05em;color:#fff;text-align:center;text-transform:uppercase">Your box<br>sells the<br><span style="font-family:Serif;font-style:italic;font-weight:400;text-transform:none;color:#34d5a0;letter-spacing:-.01em">next order.</span></div>
+    <span class="cta">DM us “GROWTH” <i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#34d5a0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span>
+    <div style="font:700 34px Inter;color:#fff">ecommwave.org</div>
+  </div>
+</div>
+<script>
+const G=id=>document.getElementById(id), W=(w,l)=>RL.W(w,l), L=i=>RL.L(i), C=clamp;
+function pin(id,t,t0,t1,x,y){const p=RL.pop(t,t0),o=C((t-t1)/.2);const el=G(id);el.style.opacity=C(p*1.5)*(1-o);el.style.left=x+'px';el.style.top=y+'px';el.style.transform=`translate(-50%,-50%) scale(${p})`;}
+function on(wx,wy,s,sy=700){return{s,x:(540-wx)*s,y:(sy-760)-(wy-760)*s};}
+const ins=G('ins'); const IX=380, IY=560;
+// world-space rect of an element inside the insert card (card rotated -3deg about its centre: small, ignore for boxes -> boxes are children-rotated)
+function mb(id,el,t,t0,t1,pad=10){const b=G(id);const x=el.offsetLeft,y=el.offsetTop;
+  b.style.left=(IX+x-pad)+'px';b.style.top=(IY+y-pad)+'px';b.style.width=(el.offsetWidth+2*pad)+'px';b.style.height=(el.offsetHeight+2*pad)+'px';
+  b.style.transformOrigin=`${230-x+pad}px ${320-y+pad}px`;b.style.transform=ins.style.transform;
+  const p=RL.ease(t,t0,.3);b.style.opacity=(p*(1-C((t-t1)/.2))).toFixed(3);}
+window.DUR=VO.dur;
+function render(t){
+  const tMost=W('Most',1)-0.15, tBr=L(5).start-0.15, tCard=W('card',6), tEnd=L(11).start;
+  const cy=IY+320;
+  const cam=RL.cam(t,[
+    on(600,700,1.2,720),
+    {t:W('next',0)-0.2,...on(610,cy,1.12,700),d:.6},
+    {t:tMost,...on(540,560,1.1,700),d:.7},
+    {t:W('product',2)-0.15,...on(470,520,1.3,700),d:.5},
+    {t:W('Nothing',2)-0.15,...on(540,560,1.15,700),d:.5},
+    {t:L(3).start-0.1,...on(540,520,1.0,760),d:.6},
+    {t:tBr,...on(540,640,1.0,700),d:.6},
+    {t:tCard-0.1,...on(610,cy,1.05,700),d:.7},
+    {t:W('First',7)-0.1,...on(610,IY+130,1.6,640),d:.6},
+    {t:W('how',8)-0.15,...on(610,IY+370,1.55,640),d:.6},
+    {t:W('Last',9)-0.1,...on(610,IY+560,1.6,640),d:.6},
+    {t:W('Want',11)-0.4,...on(610,cy,1.0,700),d:.5},
+    {t:tEnd,s:.7,x:0,y:0,d:.6},
+  ]);
+  G('world').style.transform=cam.css;
+  // insert card: teaser in the hook, slides out on "Most", back in on "card"
+  const inA=RL.ease(t,0.05,.55,'expo'), outA=RL.ease(t,tMost,.5,'inout'), inB=RL.ease(t,tCard-0.15,.6,'expo');
+  let k=t<tCard-0.15? inA*(1-outA) : inB;
+  ins.style.transform=`translate(${((1-k)*-60).toFixed(1)}px,${((1-k)*-260).toFixed(1)}px) rotate(${(-3-(1-k)*6).toFixed(2)}deg) scale(${(0.86+0.14*k).toFixed(3)})`;
+  ins.style.opacity=C(k*1.4).toFixed(3);
+  G('photo').style.transform=`translateY(${((1-RL.ease(t,0,.5,'expo'))*900).toFixed(1)}px)`;
+  // problem pins
+  pin('pProd',t,W('product',2),L(3).start,330,420);
+  pin('pPaper',t,W('paper',2),L(3).start,640,620);
+  pin('pNothing',t,W('Nothing',2),L(3).start,540,790);
+  // notification: delivered (happy) -> one week later (forget)
+  const nIn=RL.pop(t,W('happy',3)-0.1,.45), nOut=C((t-tBr)/.25);
+  G('noti').style.opacity=(C(nIn*1.4)*(1-nOut)).toFixed(3); G('noti').style.transform=`translateY(${((1-nIn)*-60).toFixed(1)}px) scale(${(0.9+0.1*nIn).toFixed(3)})`;
+  const wk=t>=W('next',4)-0.05;
+  G('nT').textContent=wk?'NOVA':'Delivered'; G('nS').textContent=wk?'No new messages.':'Your NOVA order is at your door.'; G('nTm').textContent=wk?'7 days later':'now';
+  const lost=RL.ease(t,W('forget',4),.5)*(1-RL.ease(t,tBr,.3));
+  G('photo').style.filter=`grayscale(${lost.toFixed(2)}) brightness(${(1-0.25*lost).toFixed(2)})`;
+  RL.scribble(G('hForgot'),t,W('forget',4)+0.1,.5); G('hForgot').style.opacity=(t>W('forget',4)&&t<tBr+0.1)?1:0;
+  // fix
+  pin('pCard',t,tCard+0.1,W('First',7),760,500);
+  mb('bTy',G('iTy'),t,W('thank',7),W('Then',8));
+  RL.scribble(G('hName'),t,W('name',7),.45); G('hName').style.opacity=(t>W('name',7)&&t<W('Then',8))?1:0;
+  mb('bTips',G('iTips'),t,W('use',8),W('Last',9));
+  ['three','short','tips'].forEach((w,i)=>{const p=RL.pop(t,W(w,8)-0.05,.35);const el=G('tp'+i);
+    el.style.opacity=(t<tCard?1:C(p*1.5)).toFixed(3); el.style.transform=t<tCard?'none':`translateX(${((1-p)*-24).toFixed(1)}px)`;});
+  mb('bOf',G('iOf'),t,W('reason',9),tEnd-0.2,8);
+  const pulse=t>W('next',10)?Math.sin(C((t-W('next',10))/0.5)*Math.PI):0; G('iOf').style.transform=`scale(${(1+0.05*pulse).toFixed(3)})`;
+  RL.scribble(G('hTwo'),t,W('next',10),.45); G('hTwo').style.opacity=(t>W('next',10)&&t<W('Want',11))?1:0;
+  // bridge, end, captions, chapter
+  RL.bridge(G('bridge'),t); const bo=+G('bridge').style.opacity||0;
+  const e=RL.ease(t,tEnd,.5); G('end').style.opacity=e; G('end').style.transform=`scale(${0.94+0.06*e})`;
+  G('world').style.opacity=1-e;
+  RL.chapter(G('chap'),t); let cs=0; VO.lines.forEach(l=>{if(l.chapter&&t>=l.start-0.25)cs=l.start-0.25;}); G('chap').style.opacity*=(1-e)*(1-C((t-cs-2.6)/0.35));
+  RL.caption(G('cap'),t); G('cap').style.opacity=(1-bo).toFixed(3);
+}
+render(0);
+</script></body></html>

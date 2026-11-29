@@ -1,0 +1,37 @@
+{
+ "engine": "kokoro",
+ "voice": "am_puck",
+ "music": false,
+ "lang": "en-us",
+ "lines": [
+  {"text": "Customers think it will *always be there?*", "chapter": "THE PROBLEM"},
+  {"text": "Your page just says *in stock.*"},
+  {"text": "So they wait. *Maybe next week.*", "chapter": "PICTURE THIS"},
+  {"text": "Then it *sells out.*"},
+  {"text": "And that sale is *gone.*", "hold": 0.7},
+  {"text": "Want to fix this? *Here's how!*", "chapter": "THE FIX", "loud": true, "hold": 0.5},
+  {"text": "When stock is low, *say it.*"},
+  {"text": "Show the *real number,* like only three left."},
+  {"text": "Let it update *by itself* with every order."},
+  {"text": "Only when it's true. *Never fake it.*"},
+  {"text": "Sold out? Add a *notify me* button."},
+  {"text": "Want more orders? DM us *GROWTH.*"}
+ ],
+ "cues": [
+  {"sfx": "swoosh", "line": 0, "word": "Customers", "offset": -0.1},
+  {"sfx": "pop", "line": 0, "word": "always"},
+  {"sfx": "pop", "line": 1, "word": "in"},
+  {"sfx": "whoosh", "line": 2, "word": "So", "offset": -0.15},
+  {"sfx": "tick", "line": 2, "word": "next"},
+  {"sfx": "error", "line": 3, "word": "sells"},
+  {"sfx": "error", "line": 4, "word": "gone"},
+  {"sfx": "whoosh", "line": 5, "word": "Want"},
+  {"sfx": "ding", "line": 5, "word": "how"},
+  {"sfx": "pop", "line": 6, "word": "say"},
+  {"sfx": "ding", "line": 7, "word": "number"},
+  {"sfx": "tap", "line": 8, "word": "itself"},
+  {"sfx": "pop", "line": 9, "word": "Never"},
+  {"sfx": "ding", "line": 10, "word": "notify"},
+  {"sfx": "pop", "line": 11, "word": "GROWTH"}
+ ]
+}

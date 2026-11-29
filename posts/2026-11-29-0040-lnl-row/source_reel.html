@@ -1,0 +1,215 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../common.css">
+<script src="../common.js"></script>
+<script src="vo/timing.js"></script>
+<script src="../reel.js"></script>
+<!-- NAVY Reel (L-N-L MIDDLE): show real stock levels honestly ("Only 3 left" only when true, updates itself, notify me
+     when sold out). REEL STYLE: word-synced captions, cues on words (RL.W), chapter pills, loud fix bridge, one continuous
+     camera on a realistic NOVA phone with a REAL product photo, handwritten asides, voice + sfx, no music. -->
+<style>
+
+@font-face{font-family:"Hand";src:url(../fonts/hand.woff2) format("woff2")}
+:root{--ink:#0d1b3e;--mint:#34d5a0;--bad:#ff6b7a}
+body{background:#0a1a47}
+#stage{background:radial-gradient(760px 640px at 50% 42%,rgba(52,213,160,.16) 0%,rgba(52,213,160,0) 70%),radial-gradient(900px 700px at 100% 0%,#145466 0%,rgba(20,84,102,0) 70%),radial-gradient(800px 700px at 0% 100%,#11306b 0%,rgba(17,48,107,0) 70%),#0a1a47}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.6px,transparent 1.7px);background-size:36px 36px}
+.wave{position:absolute;left:0;width:1080px;opacity:.55}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 760px}
+.phone{position:absolute;left:540px;top:760px;width:370px;height:760px;margin:-380px 0 0 -185px;border-radius:58px;background:#0b1020;padding:12px;
+  box-shadow:0 50px 100px rgba(0,0,0,.45),0 0 0 2px #33406a,inset 0 0 0 2px #2b3448}
+.scr{position:relative;width:100%;height:100%;border-radius:47px;overflow:hidden;background:#fff;font-family:Inter;color:#0f172a}
+.isl{position:absolute;left:50%;top:11px;width:96px;height:28px;border-radius:16px;background:#000;transform:translateX(-50%);z-index:9}
+.view{position:absolute;inset:0;background:#fff}
+.sb{height:46px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 30px 4px;font:600 15px Inter}
+.bar{height:38px;display:flex;align-items:center;justify-content:center;gap:8px;font:800 13.5px Inter;letter-spacing:.06em;color:#fff;background:#e5484d}
+.bar b{font:800 15px "Inter Display";letter-spacing:.04em;background:rgba(0,0,0,.18);padding:3px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.bar.ok{background:#0f1f4d;letter-spacing:.02em;font-size:13px}
+.bar.ok i{width:9px;height:9px;border-radius:50%;background:#34d5a0;display:inline-block}
+.nv{height:46px;display:flex;align-items:center;justify-content:center;font:800 19px "Inter Display";letter-spacing:.08em;color:#0f1f4d;position:relative}
+.nv .mi{position:absolute;left:20px;top:15px;width:20px;height:14px;border-top:2.5px solid #0f1f4d;border-bottom:2.5px solid #0f1f4d}
+.nv .mi:after{content:"";position:absolute;left:0;right:0;top:3.5px;border-top:2.5px solid #0f1f4d}
+.nv .bag{position:absolute;right:20px;top:12px;width:20px;height:22px}
+.pimg{margin:0 14px;height:200px;border-radius:18px;background:#e9e0d4;overflow:hidden;position:relative}
+.pimg img{position:absolute;right:-110px;top:-6px;height:212px}
+.pi{padding:14px 18px 0}
+.t1 b{font:800 23px "Inter Display";letter-spacing:-.02em}
+.st{font:500 13px Inter;color:#64748b;margin-top:4px}.st i{color:#f5b301;font-style:normal;letter-spacing:1px}
+.pr{display:flex;align-items:baseline;gap:10px;margin-top:10px}
+.pr .now{font:800 26px "Inter Display";color:#e5484d}.pr s{font:600 17px Inter;color:#94a3b8}
+.pr .tag{font:800 12px Inter;color:#fff;background:#e5484d;border-radius:6px;padding:4px 7px;letter-spacing:.04em}
+.ends{margin-top:12px;border-radius:12px;padding:10px 12px;background:#f0fbf6;border:1.5px solid #bfe9d6;font:600 13.5px/1.35 Inter;color:#0f5c43;display:flex;gap:9px;align-items:center}
+.lb{font:700 13px Inter;margin-top:14px;color:#334155}
+.sz{display:flex;gap:8px;margin-top:8px}.sz div{width:52px;height:40px;border-radius:10px;border:1.5px solid #cbd5e1;display:grid;place-items:center;font:700 14px Inter}
+.sz div.on{border-color:#0f1f4d;background:#0f1f4d;color:#fff}
+.btn{position:absolute;left:18px;right:18px;bottom:24px;height:56px;border-radius:16px;background:#0f1f4d;color:#fff;display:flex;align-items:center;justify-content:center;font:700 17px Inter;z-index:3}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:8;pointer-events:none}
+/* overlays */
+.pin{position:absolute;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font:700 24px Inter;padding:10px 20px 10px 10px;border-radius:999px;box-shadow:0 16px 34px rgba(0,0,0,.3);white-space:nowrap}
+.pin .d{width:26px;height:26px;border-radius:50%;background:#0ea472;box-shadow:0 0 0 5px rgba(14,164,114,.22)}
+.pin.bad .d{background:#e5484d;box-shadow:0 0 0 5px rgba(229,72,77,.2)}
+.pin.cal .d{background:#0f1f4d;box-shadow:0 0 0 5px rgba(15,31,77,.18)}
+.hbox{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:20}
+#chap{position:absolute;left:50%;top:190px;background:#fff;color:#0a1a47;font:800 22px Inter;letter-spacing:.16em;padding:12px 24px;border-radius:999px;transform-origin:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#cap{position:absolute;left:70px;right:70px;top:1335px;text-align:center;font:800 64px/1.12 "Inter Display";letter-spacing:-.035em;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+#cap .rw{display:inline-block;will-change:transform,opacity,filter}
+#cap .hl{color:var(--mint)}
+.hand{position:absolute;font:700 54px Hand;color:var(--mint);white-space:nowrap}
+.bridge{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,26,71,.82);opacity:0;z-index:50}
+.bridge .bt{font:900 96px/1.05 "Inter Display";letter-spacing:-.04em;color:#fff;text-align:center;padding:0 90px}
+.bridge .bw{display:inline-block}.bridge .hl{color:#34d5a0}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;opacity:0;padding-bottom:180px}
+.cta{background:var(--mint);color:#0a1a47;font:800 50px "Inter Display";letter-spacing:-.02em;padding:24px 28px 24px 50px;border-radius:999px;display:inline-flex;align-items:center;gap:26px;box-shadow:0 24px 50px rgba(52,213,160,.3)}
+.cta i{width:70px;height:70px;border-radius:50%;background:#0a1a47;display:grid;place-items:center}
+
+.stk{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font:600 14px Inter;color:#475569;border-radius:10px;padding:7px 10px;background:#f1f5f9}
+.stk i{width:9px;height:9px;border-radius:50%;background:#94a3b8;display:inline-block}
+.stk.low{background:#fff4e5;color:#9a4b00;font-weight:800}.stk.low i{background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.2)}
+.stk.out{background:#fdecec;color:#b42318;font-weight:800}.stk.out i{background:#e5484d}
+.btn.sold{background:#cbd5e1;color:#64748b}
+.btn.notify{background:#fff;color:#0f1f4d;box-shadow:inset 0 0 0 2.5px #0f1f4d}
+.sz div.x{color:#cbd5e1;text-decoration:line-through}
+.toast{position:absolute;left:12px;right:12px;top:52px;border-radius:18px;background:rgba(255,255,255,.97);box-shadow:0 12px 30px rgba(15,23,42,.25);padding:11px 13px;display:flex;gap:11px;align-items:center;z-index:7;font-family:Inter}
+.toast .ic{width:36px;height:36px;border-radius:9px;background:#0f1f4d;color:#fff;display:grid;place-items:center;font:800 11px "Inter Display";letter-spacing:.06em;flex:none}
+.toast b{display:block;font:700 13px Inter;color:#0f172a}.toast span{display:block;font:500 12px Inter;color:#64748b;margin-top:2px}
+.fakechip{position:absolute;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#b42318;font:800 30px Inter;padding:14px 26px 14px 16px;border-radius:999px;box-shadow:0 16px 34px rgba(0,0,0,.3);white-space:nowrap}
+.fakechip i{width:22px;height:22px;border-radius:50%;background:#e5484d;display:inline-block}
+.strike{position:absolute;left:-8%;top:50%;height:7px;width:116%;background:#ff6b7a;border-radius:6px;transform-origin:left center;transform:rotate(-6deg) scaleX(0)}
+</style></head><body>
+<div id="stage"><div class="dots"></div>
+  <svg class="wave" style="top:1560px" height="260" viewBox="0 0 1080 260"><path d="M-20 150 C 200 60, 380 230, 600 140 S 960 60, 1100 120" fill="none" stroke="#34d5a0" stroke-width="3"/><path d="M-20 190 C 220 100, 400 260, 620 175 S 980 100, 1100 160" fill="none" stroke="#34d5a0" stroke-opacity=".45" stroke-width="2"/></svg>
+  <div id="world">
+    <div class="phone" id="ph"><div class="scr" id="scr"><div class="isl"></div>
+      <div class="view" id="vA">
+        <div class="sb"><span id="clock">9:41</span><span>●●● ▮</span></div>
+        <div class="bar ok" id="bar"><span><i></i>&nbsp;FREE SHIPPING OVER $50</span></div>
+        <div class="nv"><i class="mi"></i>NOVA<svg class="bag" viewBox="0 0 24 24" fill="none" stroke="#0f1f4d" stroke-width="2.2" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></div>
+        <div class="pimg"><img src="../assets/hero_woman.png"></div>
+        <div class="pi">
+          <div class="t1"><b>Linen Wrap Dress</b></div>
+          <div class="st"><i>★★★★★</i> 4.7 · 126 reviews</div>
+          <div class="pr" id="price"><span class="now" style="color:#0f172a">$75</span></div>
+          <div class="stk" id="stk"><i></i><span id="stkT">In stock</span></div>
+          <div class="lb">Size</div>
+          <div class="sz" id="sz"><div>XS</div><div class="on">S</div><div>M</div><div>L</div></div>
+        </div>
+        <div class="btn" id="btnA">Add to cart</div>
+        <div class="toast" id="toast"><div class="ic">NOVA</div><div><b>New order · Linen Wrap Dress</b><span>Size S · just now</span></div></div>
+        <div class="flash" id="flash"></div>
+      </div>
+      <svg class="hbox" width="346" height="736"><rect id="rB" fill="none" stroke="#e5484d" stroke-width="4" stroke-dasharray="10 8" rx="10"/><rect id="rG" fill="none" stroke="#34d5a0" stroke-width="5" rx="12"/><rect id="rN" fill="none" stroke="#34d5a0" stroke-width="5" rx="14"/></svg>
+    </div></div>
+    <div class="pin cal" id="pAlways"><span class="d"></span>Always there?</div>
+    <div class="pin bad" id="pVague"><span class="d"></span>No real number</div>
+    <div class="pin cal" id="pWeek"><span class="d"></span>Next week</div>
+    <div class="pin bad" id="pOut"><span class="d"></span>Sold out</div>
+    <div class="pin" id="pLow"><span class="d"></span>Low stock? Say it</div>
+    <div class="pin" id="pReal"><span class="d"></span>The real number</div>
+    <div class="pin" id="pAuto"><span class="d"></span>Updates by itself</div>
+    <div class="pin" id="pNotify"><span class="d"></span>Notify me</div>
+  </div>
+  <div class="hand" id="hLater" style="left:770px;top:520px;color:#ff6b7a;transform:rotate(-8deg)">later…</div>
+  <div class="hand" id="hLost" style="left:40px;top:1000px;color:#ff6b7a;font-size:62px;transform:rotate(-7deg)">sale lost</div>
+  <div class="hand" id="hTrue" style="left:735px;top:420px;font-size:54px;line-height:1;white-space:normal;width:320px;transform:rotate(-6deg)">only if<br>it's true</div>
+  <div class="fakechip" id="fake"><i></i>Only 1 left! (always)<span class="strike" id="strike"></span></div>
+  <div id="chap"></div>
+  <div id="cap"></div>
+  <div class="bridge" id="bridge"></div>
+  <div id="end">
+    <img src="../assets/logo_white.png" style="height:58px">
+    <div style="font:900 100px/1 'Inter Display';letter-spacing:-.05em;color:#fff;text-align:center;text-transform:uppercase">Low stock?<br><span style="font-family:Serif;font-style:italic;font-weight:400;text-transform:none;color:#34d5a0;letter-spacing:-.01em">Say it honestly.</span></div>
+    <span class="cta">DM us “GROWTH” <i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#34d5a0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span>
+    <div style="font:700 34px Inter;color:#fff">ecommwave.org</div>
+  </div>
+</div>
+<script>
+const G=id=>document.getElementById(id), W=(w,l)=>RL.W(w,l), L=i=>RL.L(i), C=clamp;
+const SX=540-185+12, SY=760-380+12;
+const scr=G('scr');
+function rel(el){let x=0,y=0;while(el&&el!==scr){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent;}return{x,y};}
+function box(rect,el,pad,dt){const p=rel(el);rect.setAttribute('x',p.x-pad);rect.setAttribute('y',p.y-pad);
+  const w=el.offsetWidth+2*pad,h=el.offsetHeight+2*pad;rect.setAttribute('width',w);rect.setAttribute('height',h);
+  if(rect.getAttribute('stroke-dasharray'))return; const LEN=2*(w+h);rect.style.strokeDasharray=LEN;rect.style.strokeDashoffset=LEN*(1-dt);}
+function pin(id,t,t0,t1,x,y){const p=RL.pop(t,t0),o=C((t-t1)/.2);const el=G(id);el.style.opacity=C(p*1.5)*(1-o);el.style.left=x+'px';el.style.top=y+'px';el.style.transform=`translate(-50%,-50%) scale(${p})`;}
+window.DUR=VO.dur;
+function render(t){
+  const tSo=W('So',2)-0.15, tSells=W('sells',3), tGone=W('gone',4), tBr=L(5).start-0.15, tFix=L(6).start-0.1, tEnd=L(11).start;
+  const tSay=W('say',6), tReal=W('real',7), tThree=W('three',7), tItself=W('itself',8), tOrder=W('order',8);
+  const tOnly=W('Only',9), tNever=W('Never',9), tSold=W('Sold',10), tNot=W('notify',10);
+  const stkY=()=>SY+rel(G('stk')).y;
+  // ---------- camera ----------
+  const cam=RL.cam(t,[
+    {t:0,s:1.15,x:0,y:20},
+    {t:W('always',0)-0.1,s:1.2,x:0,y:30,d:.6},
+    {t:W('in',1)-0.25,s:1.35,x:0,y:10,d:.6},
+    {t:tSo,s:1.05,x:0,y:20,d:.7},
+    {t:tSells-0.15,s:1.22,x:0,y:-40,d:.5},
+    {t:W('sale',4),s:1.1,x:0,y:10,d:.6},
+    {t:tBr,s:1.0,x:0,y:40,d:.6},
+    {t:tFix,s:1.32,x:0,y:15,d:.7},
+    {t:tReal-0.1,s:1.38,x:0,y:10,d:.6},
+    {t:W('Let',8)-0.1,s:1.12,x:0,y:60,d:.6},
+    {t:tOrder-0.1,s:1.3,x:0,y:20,d:.5},
+    {t:tOnly-0.1,s:1.0,x:0,y:-20,d:.6},
+    {t:tSold-0.1,s:1.22,x:0,y:-40,d:.6},
+    {t:tEnd,s:.7,x:0,y:0,d:.6},
+  ]);
+  G('world').style.transform=cam.css;
+  const inP=RL.ease(t,0.0,.5,'expo'); G('ph').style.transform=`translateY(${(1-inP)*1000}px)`;
+  // ---------- product state ----------
+  const stk=G('stk'), stT=G('stkT'), btn=G('btnA'), szs=G('sz').children;
+  let state='in';
+  if(t>=tSells && t<tFix) state='out1';
+  else if(t>=tSay && t<tItself) state='low3';
+  else if(t>=tItself && t<tOrder) state='low3';
+  else if(t>=tOrder && t<tSold) state='low2';
+  else if(t>=tSold && t<tEnd) state='out2';
+  if(state==='in'){stk.className='stk';stT.textContent='In stock';}
+  if(state==='out1'||state==='out2'){stk.className='stk out';stT.textContent=state==='out2'?'Sold out in size S':'Sold out';}
+  if(state==='low3'){stk.className='stk low';stT.textContent='Only 3 left in size S';}
+  if(state==='low2'){stk.className='stk low';stT.textContent='Only 2 left in size S';}
+  btn.className='btn'+(state==='out1'?' sold':state==='out2'&&t>=tNot-0.05?' notify':state==='out2'?' sold':'');
+  btn.textContent=state==='out1'?'Sold out':state==='out2'?(t>=tNot-0.05?'🔔  Notify me when it’s back':'Sold out'):'Add to cart';
+  [...szs].forEach((d,i)=>{d.className=(i===1?'on':'')+((state==='out1')&&i!==1?' x':'');});
+  if(state==='out1'||state==='out2'){szs[1].className='x';szs[1].style.borderColor='#e2e8f0';} else szs[1].style.borderColor='';
+  const sp=t>=tSay?RL.pop(t,tSay,.4):1; const pulse=t>=tThree&&t<tThree+.6?1+0.12*Math.sin(C((t-tThree)/.6)*Math.PI):1;
+  stk.style.transform=`scale(${(state.startsWith('low')? (0.7+0.3*sp)*pulse:1).toFixed(3)})`; stk.style.transformOrigin='left center';
+  // ---------- L0/L1 ----------
+  pin('pAlways',t,W('always',0),W('in',1),540,SY+150);
+  box(G('rB'),stk,6,1); G('rB').style.opacity=(t>=W('in',1)&&t<tSo)?1:0;
+  pin('pVague',t,W('stock',1),tSo,540,stkY()+130);
+  // ---------- L2 wait ----------
+  RL.scribble(G('hLater'),t,W('Maybe',2),.45); G('hLater').style.opacity=(t>W('Maybe',2)&&t<tSells)?1:0;
+  pin('pWeek',t,W('next',2),tSells,540,SY+150);
+  const fl=t>=W('next',2)&&t<W('next',2)+0.3?Math.sin(C((t-W('next',2))/0.3)*Math.PI):0; G('flash').style.opacity=(fl*0.7).toFixed(3);
+  G('clock').textContent=t>=W('next',2)+0.15&&t<tFix?'Mon 8:05':'9:41';
+  // ---------- L3/L4 sold out ----------
+  const sh=t>tSells&&t<tSells+.4?Math.sin((t-tSells)*60)*10*(1-(t-tSells)/.4):0; G('ph').style.marginLeft=(-185+sh)+'px';
+  pin('pOut',t,tSells+0.05,tBr,540,SY+150);
+  const lost=RL.ease(t,tGone,.5)*(1-RL.ease(t,tFix-0.3,.35));
+  G('ph').style.filter=`grayscale(${lost.toFixed(2)}) brightness(${(1-0.25*lost).toFixed(2)})`;
+  RL.scribble(G('hLost'),t,tGone,.45); G('hLost').style.opacity=(t>tGone&&t<tBr+0.2)?1:0;
+  // ---------- the fix ----------
+  box(G('rG'),stk,6,RL.draw(t,tSay)); G('rG').style.opacity=(t>=tSay&&t<W('Let',8))?1:0;
+  pin('pLow',t,tSay+0.05,tReal,540,SY+150);
+  pin('pReal',t,tReal,W('Let',8),540,stkY()+130);
+  // toast: new order lands on "itself", count drops on "order"
+  const tp=RL.ease(t,tItself-0.05,.4,'out')*(1-RL.ease(t,tOnly-0.2,.3));
+  G('toast').style.transform=`translateY(${((1-tp)*-120).toFixed(1)}px)`; G('toast').style.opacity=tp.toFixed(3);
+  pin('pAuto',t,tItself+0.1,tOnly,540,stkY()+130);
+  // L9: only when true / never fake
+  RL.scribble(G('hTrue'),t,W('true',9)-0.1,.45); G('hTrue').style.opacity=(t>W('true',9)-0.1&&t<tSold)?1:0;
+  const fk=RL.pop(t,tOnly+0.1); G('fake').style.left='540px'; G('fake').style.top='1185px';
+  G('fake').style.opacity=(C(fk*1.5)*(1-C((t-tSold+0.1)/.2))).toFixed(3); G('fake').style.transform=`translateX(-50%) rotate(-3deg) scale(${fk.toFixed(3)})`;
+  G('strike').style.transform=`rotate(-6deg) scaleX(${RL.draw(t,tNever,.3).toFixed(3)})`;
+  // L10: sold out -> notify me
+  box(G('rN'),btn,6,RL.draw(t,tNot)); G('rN').style.opacity=(t>=tNot&&t<tEnd)?1:0;
+  pin('pNotify',t,tNot+0.05,tEnd,540,SY+736-140);
+  // bridge + captions + chapter + end
+  RL.bridge(G('bridge'),t); const bo=+G('bridge').style.opacity||0;
+  const e=RL.ease(t,tEnd,.5); G('end').style.opacity=e; G('end').style.transform=`scale(${0.94+0.06*e})`;
+  G('world').style.opacity=1-e; G('fake').style.opacity*=1-e;
+  RL.chapter(G('chap'),t); G('chap').style.opacity*=1-e;
+  RL.caption(G('cap'),t); G('cap').style.opacity=(1-bo).toFixed(3);
+}
+render(0);
+</script></body></html>

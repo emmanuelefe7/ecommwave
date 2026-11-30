@@ -1,0 +1,147 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../light.css"><script src="../light.js"></script>
+<!-- SIMILAR-3 [LIGHT] "Checkout trust lines": 3 separate posts, one template.
+     NEW layout: left-aligned kicker + 2 stacked slabs with micon beside the 2nd, realistic NOVA checkout phone on the right
+     (real product photo), one big white "zoom" card on the left that magnifies the ONE trust line sitting right above Pay,
+     joined to it by a mint connector. Locked LIGHT palette (#e6ecf7, navy slabs, mint accents, grey rings). -->
+<style>
+.lt{background:radial-gradient(520px 520px at 66% 62%,#ffffff 0%,rgba(255,255,255,0) 70%),radial-gradient(420px 300px at 40% 66%,rgba(79,209,160,.26),rgba(79,209,160,0) 70%),var(--lbg)}
+.kick{position:absolute;left:114px;top:112px}
+.hd{position:absolute;left:84px;top:188px}
+.hd .slab{position:relative}
+.r2{display:flex;align-items:center;gap:22px;margin-top:16px;margin-left:56px}
+.r2 .micon{position:relative}
+.phone{position:absolute;left:560px;top:488px;width:440px;height:740px;border-radius:62px;background:#0b1020;padding:12px;box-shadow:0 60px 100px rgba(21,42,89,.30),0 12px 26px rgba(21,42,89,.14),inset 0 0 0 2px #2b3448;transform:rotate(2deg)}
+.scr{position:relative;width:100%;height:100%;border-radius:51px;overflow:hidden;background:#fff;font-family:Inter;color:#0f172a}
+.isl{position:absolute;left:50%;top:12px;width:104px;height:30px;border-radius:18px;background:#000;transform:translateX(-50%);z-index:5}
+.sb{height:52px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 34px 4px;font:600 17px Inter}
+.nv{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font:800 23px "Inter Display";letter-spacing:.1em;color:#0f1f4d;border-bottom:1px solid #eef1f5}
+.nv small{font:600 16px Inter;letter-spacing:0;color:#64748b}
+.it{display:flex;gap:14px;align-items:center;padding:20px 24px;border-bottom:1px solid #eef1f5}
+.it .th{position:relative;width:78px;height:78px;border-radius:14px;overflow:hidden;flex:none;background:#f1efec}
+.it .th img{width:100%;height:100%;object-fit:cover}
+.it .q{position:absolute;right:-2px;top:-2px;width:26px;height:26px;border-radius:50%;background:#64748b;color:#fff;font:700 14px Inter;display:grid;place-items:center}
+.it b{font:700 19px Inter;display:block}.it span{font:500 16px Inter;color:#64748b}
+.it .p{margin-left:auto;font:700 19px Inter}
+.ln{display:flex;justify-content:space-between;padding:12px 24px 0;font:500 17px Inter;color:#475569}
+.tot{display:flex;justify-content:space-between;padding:16px 24px 0;font:800 22px Inter;color:#0f172a}
+.fld{margin:18px 24px 0;height:52px;border-radius:12px;box-shadow:inset 0 0 0 1.5px #dbe2ec;display:flex;align-items:center;padding:0 16px;font:500 16px Inter;color:#94a3b8}
+.trust{margin:22px 18px 0;border-radius:14px;background:#f0fbf6;box-shadow:0 0 0 3px #4fd1a0;padding:12px 14px;font:700 17px Inter;color:#0f2b24;display:flex;align-items:center;gap:10px}
+.trust .ti{width:34px;height:34px;border-radius:50%;background:#4fd1a0;display:grid;place-items:center;flex:none}
+.pay{margin:14px 18px 0;height:64px;border-radius:14px;background:#152a59;color:#fff;font:700 21px Inter;display:flex;align-items:center;justify-content:center;gap:10px}
+/* zoom card */
+.zoom{position:absolute;left:80px;width:470px;background:#fff;border-radius:28px;padding:30px 32px;box-shadow:0 40px 80px rgba(21,42,89,.20),0 0 0 3px #4fd1a0;z-index:8}
+.zoom .zl{font:700 18px Inter;letter-spacing:.16em;color:#0ea472;text-transform:uppercase}
+.zoom .zr{display:flex;align-items:center;gap:18px}
+.zoom .zi{width:64px;height:64px;border-radius:50%;background:#4fd1a0;display:grid;place-items:center;flex:none}
+.zoom .zt{white-space:nowrap;margin-top:18px;font:800 40px/1.08 "Inter Display";letter-spacing:-.025em;color:#14254f}
+.zoom .zs{font:500 24px/1.35 Inter;color:#5b6b86;margin-top:12px}
+.pm{display:flex;gap:12px;margin-top:20px}
+.pm i{font-style:normal;display:grid}
+.pm span{flex:1;height:58px;border-radius:14px;box-shadow:inset 0 0 0 2px #dbe2ec;display:flex;align-items:center;justify-content:center;gap:8px;font:700 20px Inter;color:#152a59}
+.pol{display:flex;justify-content:center;gap:22px;margin-top:22px;font:500 15px Inter;color:#64748b;text-decoration:underline}
+.cnx{position:absolute;height:3px;background:#4fd1a0;z-index:7}
+.cnx:after{content:"";position:absolute;right:-8px;top:-6px;width:15px;height:15px;border-radius:50%;background:#4fd1a0}
+</style></head><body>
+
+<!-- 01 LEFT: secure checkout + payment methods -->
+<section class="s lt" id="s1">
+  <div class="ring m" style="right:-70px;top:250px;width:180px;height:180px;border-width:26px"></div>
+  <div class="ring g" style="left:-80px;top:560px;width:150px;height:150px;border-width:22px"></div>
+  <div class="ring g" style="left:-90px;top:1150px;width:190px;height:190px;border-width:28px;filter:blur(1.5px)"></div>
+  <div class="dots" style="left:120px;top:560px"></div>
+  <div class="kick">Customers stop at checkout?</div>
+  <div class="hd"><div class="slab">Show it’s</div><div class="r2"><div class="slab sm">safe to pay</div><div class="micon">i:lockn</div></div></div>
+  <div class="phone"><div class="scr"><div class="isl"></div>
+    <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="nv">NOVA<small>Checkout</small></div>
+    <div class="it"><div class="th"><img src="../assets/photos/serum_amber_in_hand_pink.jpg" style="object-position:50% 40%"><i class="q">1</i></div><div><b>Amber Glow Serum</b><span>30 ml</span></div><div class="p">$38</div></div>
+    <div class="ln"><span>Subtotal</span><span>$38.00</span></div>
+    <div class="ln"><span>Shipping</span><span>Free</span></div>
+    <div class="tot"><span>Total</span><span>$38.00</span></div>
+    <div class="fld">Card number</div>
+    <div class="fld" style="margin-top:10px">Name on card</div>
+    <div class="trust"><span class="ti">i:locks</span>Secure checkout · encrypted</div>
+    <div class="pay">Pay now</div><div class="pol"><span>Refund policy</span><span>Shipping</span><span>Privacy</span></div>
+  </div></div>
+  <div class="zoom" style="top:0px">
+    <div class="zr"><span class="zi">i:lockb</span><div class="zl">Right above Pay</div></div>
+    <div class="zt">Secure checkout</div>
+    <div class="pm"><span><i>i:card</i>Card</span><span><i>i:wallet</i>Wallet</span><span><i>i:split</i>Pay later</span></div>
+  </div>
+    <div class="cnx" style="left:550px;width:44px;top:0px"></div>
+  <div class="foot"><img src="../assets/logo_navy.png"><span>ecommwave.org</span></div>
+</section>
+
+<!-- 02 MIDDLE: returns promise in one line -->
+<section class="s lt" id="s2">
+  <div class="ring m" style="left:-70px;top:520px;width:180px;height:180px;border-width:26px"></div>
+  <div class="ring g" style="right:-70px;top:250px;width:150px;height:150px;border-width:22px"></div>
+  <div class="ring g" style="left:-90px;top:1150px;width:190px;height:190px;border-width:28px;filter:blur(1.5px)"></div>
+  <div class="dots" style="left:120px;top:560px"></div>
+  <div class="kick">Worried customers don’t pay.</div>
+  <div class="hd"><div class="slab">Add one</div><div class="r2"><div class="slab sm">returns line</div><div class="micon">i:retn</div></div></div>
+  <div class="phone"><div class="scr"><div class="isl"></div>
+    <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="nv">NOVA<small>Checkout</small></div>
+    <div class="it"><div class="th"><img src="../assets/photos/sneakers_white_walking_outdoor.jpg" style="object-position:50% 60%"><i class="q">1</i></div><div><b>Cloud Runner</b><span>White · Size 9</span></div><div class="p">$65</div></div>
+    <div class="ln"><span>Subtotal</span><span>$65.00</span></div>
+    <div class="ln"><span>Shipping</span><span>Free</span></div>
+    <div class="tot"><span>Total</span><span>$65.00</span></div>
+    <div class="fld">Card number</div>
+    <div class="fld" style="margin-top:10px">Name on card</div>
+    <div class="trust"><span class="ti">i:rets</span>Free 30-day returns</div>
+    <div class="pay">Pay now</div><div class="pol"><span>Refund policy</span><span>Shipping</span><span>Privacy</span></div>
+  </div></div>
+  <div class="zoom" style="top:0px">
+    <div class="zr"><span class="zi">i:retb</span><div class="zl">Right above Pay</div></div>
+    <div class="zt">Free 30-day returns</div>
+    <div class="zs">Not the right fit? Send it back.</div>
+  </div>
+  <div class="cnx" style="left:550px;width:44px;top:0px"></div>
+  <div class="foot"><img src="../assets/logo_navy.png"><span>ecommwave.org</span></div>
+</section>
+
+<!-- 03 RIGHT: delivery date above Pay -->
+<section class="s lt" id="s3">
+  <div class="ring m" style="right:-70px;top:250px;width:180px;height:180px;border-width:26px"></div>
+  <div class="ring g" style="left:-80px;top:560px;width:150px;height:150px;border-width:22px"></div>
+  <div class="ring g" style="left:-90px;top:1150px;width:190px;height:190px;border-width:28px;filter:blur(1.5px)"></div>
+  <div class="dots" style="left:120px;top:560px"></div>
+  <div class="kick">Will it arrive in time?</div>
+  <div class="hd"><div class="slab">Show the date</div><div class="r2"><div class="slab sm">above pay</div><div class="micon">i:truckn</div></div></div>
+  <div class="phone"><div class="scr"><div class="isl"></div>
+    <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="nv">NOVA<small>Checkout</small></div>
+    <div class="it"><div class="th"><img src="../assets/photos/mugs_pair_grey_studio.jpg"><i class="q">1</i></div><div><b>Stoneware Mug Set</b><span>Set of 2 · White</span></div><div class="p">$34</div></div>
+    <div class="ln"><span>Subtotal</span><span>$34.00</span></div>
+    <div class="ln"><span>Shipping</span><span>Free</span></div>
+    <div class="tot"><span>Total</span><span>$34.00</span></div>
+    <div class="fld">Card number</div>
+    <div class="fld" style="margin-top:10px">Name on card</div>
+    <div class="trust"><span class="ti">i:trucks</span>Arrives Thu, Dec 10</div>
+    <div class="pay">Pay now</div><div class="pol"><span>Refund policy</span><span>Shipping</span><span>Privacy</span></div>
+  </div></div>
+  <div class="zoom" style="top:0px">
+    <div class="zr"><span class="zi">i:truckb</span><div class="zl">Right above Pay</div></div>
+    <div class="zt">Arrives Thu, Dec 10</div>
+    <div class="zs">A real date, not “5–10 days”.</div>
+  </div>
+  <div class="cnx" style="left:550px;width:44px;top:0px"></div>
+  <div class="foot"><img src="../assets/logo_navy.png"><span>ecommwave.org</span></div>
+</section>
+
+<script>
+const LOCK='<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/>';
+const RET='<path d="M9 7L4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 010 9h-3"/>';
+const TRK='<path d="M3 6.5h11v9H3zM14 10h4l3 3v2.5h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>';
+LICONS.lockn=LI_(LOCK,'#152a59',46);LICONS.locks=LI_(LOCK,'#152a59',20);LICONS.lockb=LI_(LOCK,'#152a59',38);
+LICONS.retn=LI_(RET,'#152a59',46);LICONS.rets=LI_(RET,'#152a59',20);LICONS.retb=LI_(RET,'#152a59',38);
+LICONS.truckn=LI_(TRK,'#152a59',46);LICONS.trucks=LI_(TRK,'#152a59',20);LICONS.truckb=LI_(TRK,'#152a59',38);
+LICONS.card=LI_('<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/>','#152a59',24);
+LICONS.wallet=LI_('<path d="M4 7h14a2 2 0 012 2v9H5a1 1 0 01-1-1z"/><path d="M4 7l11-3v3"/><circle cx="16" cy="13" r="1.2"/>','#152a59',24);
+LICONS.split=LI_('<circle cx="12" cy="12" r="8"/><path d="M12 4v8l5.6 5.6"/>','#152a59',24);
+lightIcons();
+document.querySelectorAll('section.s').forEach(sec=>{const so=sec.getBoundingClientRect(),t=sec.querySelector('.trust').getBoundingClientRect(),z=sec.querySelector('.zoom'),c=sec.querySelector('.cnx');
+ const cy=t.top+t.height/2-so.top; z.style.top=(cy-z.offsetHeight/2)+'px'; c.style.top=(cy-1)+'px'; c.style.width=(t.left-so.left-550+4)+'px';});
+</script>
+</body></html>

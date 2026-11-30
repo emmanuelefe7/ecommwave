@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../light.css"><script src="../light.js"></script>
+<!-- LIGHT single (L-N-L RIGHT): gift note + hide prices on the packing slip. NEW layout: centred kicker + 2 slabs +
+     micon, realistic phone checkout with gift options on the left, real packing photo with a printed packing slip
+     (no prices, gift note) on the right. Locked LIGHT palette, real photos only. -->
+<style>
+.phone{position:absolute;left:80px;top:455px;width:420px;height:770px;border-radius:58px;background:#0b1020;padding:12px;box-shadow:0 50px 90px rgba(21,42,89,.28),0 10px 24px rgba(21,42,89,.12),inset 0 0 0 2px #2b3448;transform:rotate(-2deg)}
+.scr{position:relative;width:100%;height:100%;border-radius:47px;overflow:hidden;background:#fff;font-family:Inter;color:#0f172a}
+.isl{position:absolute;left:50%;top:11px;width:96px;height:28px;border-radius:15px;background:#000;transform:translateX(-50%);z-index:5}
+.sb{height:48px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 30px 4px;font:600 15px Inter}
+.ck{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #eef1f5;font:800 19px "Inter Display";letter-spacing:.08em;color:#152a59}
+.ck span{font:600 14px Inter;letter-spacing:0;color:#64748b}
+.it{display:flex;gap:12px;align-items:center;padding:14px 20px;border-bottom:1px solid #eef1f5}
+.it img{width:58px;height:58px;border-radius:12px;object-fit:cover}
+.it b{font:700 16px Inter;display:block}.it small{font:500 13px Inter;color:#64748b}
+.it .p{margin-left:auto;font:800 17px "Inter Display"}
+.sec{padding:16px 20px 6px;font:800 18px "Inter Display";letter-spacing:-.01em}
+.tg{display:flex;align-items:center;justify-content:space-between;margin:6px 16px;padding:12px 14px;border-radius:14px;border:1.5px solid #e2e8f0;font:600 15.5px Inter}
+.tg.on{border-color:#4fd1a0;background:#f2fbf7}
+.sw{width:46px;height:28px;border-radius:14px;background:#0ea472;position:relative;flex:none}
+.tg:not(.on) .sw:after{right:auto;left:3px}
+.sw:after{content:"";position:absolute;right:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.nt{margin:8px 16px;border:1.5px solid #cbd5e1;border-radius:14px;padding:10px 14px 12px}
+.nt label{font:600 12.5px Inter;color:#64748b}
+.nt p{font:500 15.5px/1.4 Inter;color:#0f172a;margin-top:4px}
+.pay{position:absolute;left:16px;right:16px;bottom:24px;height:56px;border-radius:16px;background:#152a59;color:#fff;font:700 17px Inter;display:grid;place-items:center}
+.photo{position:absolute;left:560px;top:470px;width:440px;height:420px;border-radius:34px;overflow:hidden;box-shadow:0 30px 60px rgba(21,42,89,.22)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.slip{position:absolute;left:575px;top:790px;width:410px;background:#fffdf8;border-radius:10px;box-shadow:0 34px 70px rgba(21,42,89,.28),0 0 0 1px rgba(21,42,89,.06);padding:26px 28px 28px;font-family:Inter;color:#0f172a;transform:rotate(3deg)}
+.slip .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #152a59;padding-bottom:10px}
+.slip .hd b{font:800 22px "Inter Display";letter-spacing:.1em;color:#152a59}.slip .hd span{font:600 15px Inter;color:#64748b}
+.slip .ln{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px dashed #cbd5e1;font:600 18px Inter}
+.slip .gift{font:800 13px Inter;letter-spacing:.1em;color:#fff;background:#0ea472;border-radius:999px;padding:6px 11px}
+.slip .nl{font:600 14px Inter;color:#64748b;margin-top:14px}
+.slip .nq{font:400 30px/1.15 "Serif";font-style:italic;color:#152a59;margin-top:4px}
+</style></head><body>
+<section class="s lt" id="s1">
+  <div class="ring m" style="right:-60px;top:150px;width:170px;height:170px;border-width:26px"></div>
+  <div class="ring g" style="left:-80px;top:240px;width:160px;height:160px;border-width:24px;filter:blur(1.5px)"></div>
+  <div class="dots" style="left:40px;top:1080px;height:90px;opacity:0"></div>
+  <div class="abs kick" style="left:0;right:0;top:100px;text-align:center">Buying a gift? Let them</div>
+  <div class="slab" style="left:200px;top:186px">Hide the</div>
+  <div class="slab sm" style="left:430px;top:312px">price</div>
+  <div class="micon" style="left:300px;top:304px;width:92px;height:92px">i:gift</div>
+  <div class="phone"><div class="scr"><div class="isl"></div>
+    <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="ck">NOVA<span>Checkout</span></div>
+    <div class="it"><img src="../assets/photos/mugs_pair_grey_studio.jpg"><div><b>Stoneware Mug Set</b><small>Set of 2 · White</small></div><div class="p">$34</div></div>
+    <div class="sec">Gift options</div>
+    <div class="tg on">This order is a gift<span class="sw"></span></div>
+    <div class="nt"><label>Gift note (printed in the box)</label><p>Happy birthday, Sam! Enjoy your morning coffee. Love, Jo</p></div>
+    <div class="tg on">Hide prices on packing slip<span class="sw"></span></div>
+    <div class="tg">Add gift wrap · $4<span class="sw" style="background:#cbd5e1"></span></div>
+    <div style="display:flex;justify-content:space-between;padding:14px 22px 0;font:800 18px 'Inter Display'"><span>Total</span><span>$34.00</span></div>
+    <div class="pay">Pay now</div>
+  </div></div>
+  <div class="photo"><img src="../assets/photos/hands_packing_box_paper.jpg"></div>
+  <div class="slip"><div class="hd"><b>NOVA</b><span>Packing slip</span></div>
+    <div class="ln">Stoneware Mug Set × 1<span class="gift">GIFT</span></div>
+    <div class="nl">A note for you:</div>
+    <div class="nq">“Happy birthday, Sam! Love, Jo”</div></div>
+  <div class="lc" style="position:absolute;left:560px;top:1068px;width:440px;height:112px"><div class="ic">i:note</div><div><b>Ask at checkout</b><span>Print the note, not the prices.</span></div></div>
+  <div class="foot"><img src="../assets/logo_navy.png"><span>ecommwave.org</span></div>
+</section>
+<script>
+LICONS.gift=LI_('<rect x="3.5" y="8" width="17" height="4.5" rx="1"/><path d="M5 12.5v8h14v-8M12 8v12.5"/><path d="M12 8c-1.5-3.5-5.5-4-5.5-1.5S10 8 12 8zM12 8c1.5-3.5 5.5-4 5.5-1.5S14 8 12 8z"/>','#152a59',44);
+LICONS.note=LI_('<path d="M6 3.5h9l3.5 3.5v13.5H6z"/><path d="M9 11h6M9 15h4"/>','#152a59',30);
+lightIcons();</script>
+</body></html>

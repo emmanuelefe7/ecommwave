@@ -1,0 +1,647 @@
+{
+ "dur": 26.17,
+ "engine": "kokoro",
+ "music": false,
+ "lines": [
+  {
+   "start": 0.25,
+   "end": 2.46,
+   "text": "They looked. They left. No cart. Now what?",
+   "wps": 3.9,
+   "words": [
+    {
+     "w": "They",
+     "s": 0.25,
+     "e": 0.4,
+     "hl": false
+    },
+    {
+     "w": "looked.",
+     "s": 0.45,
+     "e": 0.65,
+     "hl": false
+    },
+    {
+     "w": "They",
+     "s": 0.725,
+     "e": 0.85,
+     "hl": false
+    },
+    {
+     "w": "left.",
+     "s": 0.9,
+     "e": 1.15,
+     "hl": false
+    },
+    {
+     "w": "No",
+     "s": 1.225,
+     "e": 1.4,
+     "hl": false
+    },
+    {
+     "w": "cart.",
+     "s": 1.45,
+     "e": 1.725,
+     "hl": false
+    },
+    {
+     "w": "Now",
+     "s": 1.8,
+     "e": 1.975,
+     "hl": true
+    },
+    {
+     "w": "what?",
+     "s": 2.025,
+     "e": 2.3,
+     "hl": true
+    }
+   ],
+   "chapter": "THE PROBLEM",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 2.46,
+   "end": 4.584,
+   "text": "A customer opens your product page.",
+   "wps": 3.33,
+   "words": [
+    {
+     "w": "A",
+     "s": 2.76,
+     "e": 2.81,
+     "hl": false
+    },
+    {
+     "w": "customer",
+     "s": 2.885,
+     "e": 3.314,
+     "hl": false
+    },
+    {
+     "w": "opens",
+     "s": 3.364,
+     "e": 3.689,
+     "hl": false
+    },
+    {
+     "w": "your",
+     "s": 3.714,
+     "e": 3.789,
+     "hl": false
+    },
+    {
+     "w": "product",
+     "s": 3.839,
+     "e": 4.189,
+     "hl": true
+    },
+    {
+     "w": "page.",
+     "s": 4.239,
+     "e": 4.564,
+     "hl": true
+    }
+   ],
+   "chapter": "PICTURE THIS",
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 4.584,
+   "end": 7.196,
+   "text": "They scroll, check the price, and close it.",
+   "wps": 3.35,
+   "words": [
+    {
+     "w": "They",
+     "s": 4.614,
+     "e": 4.714,
+     "hl": false
+    },
+    {
+     "w": "scroll,",
+     "s": 4.789,
+     "e": 5.164,
+     "hl": false
+    },
+    {
+     "w": "check",
+     "s": 5.379,
+     "e": 5.604,
+     "hl": false
+    },
+    {
+     "w": "the",
+     "s": 5.654,
+     "e": 5.704,
+     "hl": false
+    },
+    {
+     "w": "price,",
+     "s": 5.754,
+     "e": 6.074,
+     "hl": false
+    },
+    {
+     "w": "and",
+     "s": 6.274,
+     "e": 6.349,
+     "hl": false
+    },
+    {
+     "w": "close",
+     "s": 6.399,
+     "e": 6.699,
+     "hl": true
+    },
+    {
+     "w": "it.",
+     "s": 6.774,
+     "e": 7.001,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 7.196,
+   "end": 9.247,
+   "text": "No cart, so no cart email.",
+   "wps": 3.47,
+   "words": [
+    {
+     "w": "No",
+     "s": 7.496,
+     "e": 7.646,
+     "hl": false
+    },
+    {
+     "w": "cart,",
+     "s": 7.696,
+     "e": 7.962,
+     "hl": false
+    },
+    {
+     "w": "so",
+     "s": 8.177,
+     "e": 8.277,
+     "hl": false
+    },
+    {
+     "w": "no",
+     "s": 8.302,
+     "e": 8.427,
+     "hl": true
+    },
+    {
+     "w": "cart",
+     "s": 8.477,
+     "e": 8.752,
+     "hl": true
+    },
+    {
+     "w": "email.",
+     "s": 8.802,
+     "e": 9.227,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 9.247,
+   "end": 11.091,
+   "text": "Most stores just say nothing.",
+   "wps": 2.97,
+   "words": [
+    {
+     "w": "Most",
+     "s": 9.327,
+     "e": 9.552,
+     "hl": false
+    },
+    {
+     "w": "stores",
+     "s": 9.602,
+     "e": 9.922,
+     "hl": false
+    },
+    {
+     "w": "just",
+     "s": 9.972,
+     "e": 10.147,
+     "hl": false
+    },
+    {
+     "w": "say",
+     "s": 10.197,
+     "e": 10.372,
+     "hl": true
+    },
+    {
+     "w": "nothing.",
+     "s": 10.422,
+     "e": 11.011,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.7,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 11.791,
+   "end": 13.585,
+   "text": "Want to fix this? Here's how!",
+   "wps": 3.5,
+   "words": [
+    {
+     "w": "Want",
+     "s": 11.791,
+     "e": 11.966,
+     "hl": false
+    },
+    {
+     "w": "to",
+     "s": 11.991,
+     "e": 12.041,
+     "hl": false
+    },
+    {
+     "w": "fix",
+     "s": 12.116,
+     "e": 12.341,
+     "hl": false
+    },
+    {
+     "w": "this?",
+     "s": 12.391,
+     "e": 12.616,
+     "hl": false
+    },
+    {
+     "w": "Here's",
+     "s": 12.691,
+     "e": 12.941,
+     "hl": true
+    },
+    {
+     "w": "how!",
+     "s": 12.991,
+     "e": 13.505,
+     "hl": true
+    }
+   ],
+   "chapter": "THE FIX",
+   "hold": 0.5,
+   "loud": true,
+   "timing": "exact"
+  },
+  {
+   "start": 14.085,
+   "end": 16.19,
+   "text": "Send one browse reminder email.",
+   "wps": 2.58,
+   "words": [
+    {
+     "w": "Send",
+     "s": 14.085,
+     "e": 14.335,
+     "hl": false
+    },
+    {
+     "w": "one",
+     "s": 14.41,
+     "e": 14.585,
+     "hl": false
+    },
+    {
+     "w": "browse",
+     "s": 14.66,
+     "e": 14.981,
+     "hl": true
+    },
+    {
+     "w": "reminder",
+     "s": 15.031,
+     "e": 15.506,
+     "hl": true
+    },
+    {
+     "w": "email.",
+     "s": 15.556,
+     "e": 16.02,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 16.19,
+   "end": 18.985,
+   "text": "About one day later, show the product they viewed.",
+   "wps": 3.94,
+   "words": [
+    {
+     "w": "About",
+     "s": 16.49,
+     "e": 16.665,
+     "hl": false
+    },
+    {
+     "w": "one",
+     "s": 16.715,
+     "e": 16.89,
+     "hl": false
+    },
+    {
+     "w": "day",
+     "s": 16.94,
+     "e": 17.065,
+     "hl": false
+    },
+    {
+     "w": "later,",
+     "s": 17.115,
+     "e": 17.415,
+     "hl": false
+    },
+    {
+     "w": "show",
+     "s": 17.54,
+     "e": 17.715,
+     "hl": false
+    },
+    {
+     "w": "the",
+     "s": 17.74,
+     "e": 17.79,
+     "hl": false
+    },
+    {
+     "w": "product",
+     "s": 17.84,
+     "e": 18.165,
+     "hl": true
+    },
+    {
+     "w": "they",
+     "s": 18.215,
+     "e": 18.34,
+     "hl": true
+    },
+    {
+     "w": "viewed.",
+     "s": 18.39,
+     "e": 18.775,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 18.985,
+   "end": 21.055,
+   "text": "Add the reviews, and one clear button.",
+   "wps": 4.0,
+   "words": [
+    {
+     "w": "Add",
+     "s": 19.285,
+     "e": 19.435,
+     "hl": false
+    },
+    {
+     "w": "the",
+     "s": 19.46,
+     "e": 19.51,
+     "hl": false
+    },
+    {
+     "w": "reviews,",
+     "s": 19.56,
+     "e": 19.935,
+     "hl": true
+    },
+    {
+     "w": "and",
+     "s": 20.01,
+     "e": 20.085,
+     "hl": false
+    },
+    {
+     "w": "one",
+     "s": 20.135,
+     "e": 20.31,
+     "hl": false
+    },
+    {
+     "w": "clear",
+     "s": 20.385,
+     "e": 20.61,
+     "hl": false
+    },
+    {
+     "w": "button.",
+     "s": 20.66,
+     "e": 21.035,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 21.055,
+   "end": 23.09,
+   "text": "One email. Helpful, not pushy.",
+   "wps": 2.62,
+   "words": [
+    {
+     "w": "One",
+     "s": 21.16,
+     "e": 21.36,
+     "hl": false
+    },
+    {
+     "w": "email.",
+     "s": 21.41,
+     "e": 21.835,
+     "hl": false
+    },
+    {
+     "w": "Helpful,",
+     "s": 21.935,
+     "e": 22.335,
+     "hl": true
+    },
+    {
+     "w": "not",
+     "s": 22.495,
+     "e": 22.67,
+     "hl": false
+    },
+    {
+     "w": "pushy.",
+     "s": 22.72,
+     "e": 23.07,
+     "hl": false
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  },
+  {
+   "start": 23.09,
+   "end": 25.574,
+   "text": "Want more orders? DM us GROWTH.",
+   "wps": 2.55,
+   "words": [
+    {
+     "w": "Want",
+     "s": 23.145,
+     "e": 23.295,
+     "hl": false
+    },
+    {
+     "w": "more",
+     "s": 23.345,
+     "e": 23.52,
+     "hl": false
+    },
+    {
+     "w": "orders?",
+     "s": 23.57,
+     "e": 23.97,
+     "hl": false
+    },
+    {
+     "w": "DM",
+     "s": 24.455,
+     "e": 24.721,
+     "hl": false
+    },
+    {
+     "w": "us",
+     "s": 24.746,
+     "e": 24.871,
+     "hl": false
+    },
+    {
+     "w": "GROWTH.",
+     "s": 24.921,
+     "e": 25.494,
+     "hl": true
+    }
+   ],
+   "chapter": null,
+   "hold": 0.0,
+   "loud": false,
+   "timing": "exact"
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.15,
+   "sfx": "swoosh",
+   "id": "They"
+  },
+  {
+   "t": 1.45,
+   "sfx": "pop",
+   "id": "cart"
+  },
+  {
+   "t": 2.61,
+   "sfx": "whoosh",
+   "id": "A"
+  },
+  {
+   "t": 3.839,
+   "sfx": "pop",
+   "id": "product"
+  },
+  {
+   "t": 5.754,
+   "sfx": "tap",
+   "id": "price"
+  },
+  {
+   "t": 6.399,
+   "sfx": "swoosh",
+   "id": "close"
+  },
+  {
+   "t": 7.496,
+   "sfx": "error",
+   "id": "no"
+  },
+  {
+   "t": 10.422,
+   "sfx": "pop",
+   "id": "nothing"
+  },
+  {
+   "t": 11.791,
+   "sfx": "whoosh",
+   "id": "Want"
+  },
+  {
+   "t": 12.991,
+   "sfx": "ding",
+   "id": "how"
+  },
+  {
+   "t": 14.66,
+   "sfx": "ding",
+   "id": "browse"
+  },
+  {
+   "t": 16.94,
+   "sfx": "pop",
+   "id": "day"
+  },
+  {
+   "t": 19.56,
+   "sfx": "pop",
+   "id": "reviews"
+  },
+  {
+   "t": 20.66,
+   "sfx": "tap",
+   "id": "button"
+  },
+  {
+   "t": 21.935,
+   "sfx": "pop",
+   "id": "Helpful"
+  },
+  {
+   "t": 24.921,
+   "sfx": "pop",
+   "id": "GROWTH"
+  }
+ ]
+}

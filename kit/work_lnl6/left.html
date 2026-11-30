@@ -1,0 +1,187 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../light.css"><script src="../light.js"></script>
+<!-- LIGHT carousel (L-N-L LEFT): build a holiday gift guide page (by price, by person, ships-by date, gift cards at the end).
+     NEW layout: cover = kicker + slabs + wide realistic browser window of the NOVA gift guide (real product photos);
+     tip slides = big navy numeral + green label + headline, one realistic browser UI card, one navy rule card.
+     Locked LIGHT palette, real photos only. -->
+<style>
+.br{position:absolute;left:80px;right:80px;background:#fff;border-radius:26px;box-shadow:0 40px 90px rgba(21,42,89,.22),0 0 0 1px rgba(21,42,89,.05);overflow:hidden;font-family:Inter;color:#0f172a}
+.br .ub{height:52px;background:#f1f4f9;display:flex;align-items:center;gap:9px;padding:0 20px;border-bottom:1px solid #e5e9f0}
+.br .ub i{width:13px;height:13px;border-radius:50%;display:inline-block}
+.br .ub .u{margin-left:14px;flex:1;height:32px;border-radius:9px;background:#fff;display:flex;align-items:center;padding:0 14px;font:500 16px Inter;color:#64748b}
+.br .nv{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;border-bottom:1px solid #eef1f5;font:600 17px Inter;color:#334155}
+.br .nv b{font:800 24px "Inter Display";letter-spacing:.1em;color:#152a59}
+.br .nv span{display:flex;gap:26px}
+.ttl{padding:26px 30px 0;font:800 40px/1.05 "Inter Display";letter-spacing:-.03em}
+.ttl small{display:block;font:500 19px Inter;color:#64748b;letter-spacing:0;margin-top:8px}
+.tabs{display:flex;gap:12px;padding:20px 30px 0}
+.tabs div{padding:12px 22px;border-radius:999px;border:2px solid #dbe2ec;font:700 19px Inter;color:#334155}
+.tabs div.on{background:#152a59;border-color:#152a59;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:22px 30px 30px}
+.pc .im{height:220px;border-radius:16px;overflow:hidden;background:#eef1f5}
+.pc .im img{width:100%;height:100%;object-fit:cover}
+.pc b{display:block;font:700 18px Inter;margin-top:12px}
+.pc .st{font:500 15px Inter;color:#64748b;margin-top:3px}.pc .st i{color:#f5b301;font-style:normal;letter-spacing:1px}
+.pc .p{font:800 21px "Inter Display";margin-top:5px}
+.big{position:absolute;left:80px;top:150px;font:900 150px/1 "Inter Display";letter-spacing:-.05em;color:var(--lnavy)}
+.big:after{content:"";position:absolute;right:-30px;bottom:22px;width:24px;height:24px;border-radius:50%;background:var(--lmint)}
+.lab{position:absolute;left:300px;top:178px;font:800 24px Inter;letter-spacing:.16em;color:#0ea472;text-transform:uppercase}
+.hd{position:absolute;left:300px;right:80px;top:218px;font:800 52px/1.06 "Inter Display";letter-spacing:-.03em;color:var(--ltext)}
+.hd em{font-family:"Serif";font-style:italic;font-weight:400;color:#0ea472;letter-spacing:-.01em}
+.rule{position:absolute;left:80px;width:640px;height:118px}
+.ann{background:#152a59;color:#fff;text-align:center;font:700 20px Inter;padding:13px}
+.ann b{color:var(--lmint)}
+.ship{display:flex;align-items:center;gap:8px;font:700 15px Inter;color:#0f5c43;margin-top:6px}
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:24px 30px 30px}
+.who .w .im{height:230px;border-radius:16px;overflow:hidden;position:relative}
+.who .w .im img{width:100%;height:100%;object-fit:cover}
+.who .w b{display:block;font:800 20px/1.15 "Inter Display";margin-top:12px;letter-spacing:-.01em}
+.who .w span{display:block;font:500 15px Inter;color:#64748b;margin-top:3px}
+.gc{display:flex;gap:28px;padding:28px 30px 32px;align-items:center}
+.card{width:360px;height:226px;border-radius:20px;flex:none;position:relative;overflow:hidden;background:linear-gradient(135deg,#3356b0,#162a5c);color:#fff;padding:24px 26px;box-shadow:0 20px 40px rgba(21,42,89,.3)}
+.card b{font:800 26px "Inter Display";letter-spacing:.12em}
+.card .v{position:absolute;left:26px;bottom:22px;font:900 64px/1 "Inter Display";letter-spacing:-.03em}
+.card .g{position:absolute;right:24px;bottom:30px;font:600 17px Inter;color:rgba(255,255,255,.8)}
+.card:after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:26px solid rgba(79,209,160,.55)}
+.amts{display:flex;gap:10px;margin-top:12px}.amts div{padding:11px 20px;border-radius:12px;border:2px solid #dbe2ec;font:800 20px "Inter Display"}
+.amts div.on{border-color:#152a59;background:#152a59;color:#fff}
+.fld{margin-top:14px;font:600 16px Inter;color:#64748b}.fld p{margin-top:6px;border:1.5px solid #cbd5e1;border-radius:12px;padding:11px 14px;font:500 17px Inter;color:#0f172a}
+.btn2{margin-top:16px;height:56px;border-radius:999px;background:#152a59;color:#fff;font:700 19px Inter;display:grid;place-items:center}
+.arch{position:absolute;left:290px;top:450px;width:500px;height:640px}
+.arch .back{position:absolute;left:24px;top:24px;right:-24px;bottom:-24px;border-radius:250px 250px 36px 36px;background:var(--lmint)}
+.arch .ph{position:absolute;inset:0;border-radius:250px 250px 36px 36px;overflow:hidden;background:#d9e3ef}
+.arch .ph img{position:absolute;left:50%;bottom:0;height:630px;transform:translateX(-50%)}
+.note{position:absolute;left:80px;font:600 20px Inter;color:var(--lmuted)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="s lt" id="s1">
+  <div class="ring m" style="right:-70px;top:330px;width:180px;height:180px;border-width:28px"></div>
+  <div class="ring g" style="left:-70px;top:1120px;width:150px;height:150px;border-width:22px"></div>
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">01 / 06</div></div>
+  <div class="abs kick" style="left:80px;top:150px">Shoppers can’t decide what to gift?</div>
+  <div class="slab" style="left:62px;top:226px">Build this</div>
+  <div class="slab sm" style="left:560px;top:352px">page</div>
+  <div class="micon" style="left:440px;top:345px;width:92px;height:92px">i:gift</div>
+  <div class="br" style="top:480px">
+    <div class="ub"><i style="background:#ff6b6b"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><div class="u">yourstore.com/gift-guide</div></div>
+    <div class="nv"><b>NOVA</b><span>Shop · Gift guide · Gift cards</span></div>
+    <div class="ttl">The NOVA Gift Guide<small>Gifts they’ll actually use, sorted by budget.</small></div>
+    <div class="tabs"><div class="on">Under $25</div><div>Under $50</div><div>Under $100</div><div>Gift cards</div></div>
+    <div class="grid">
+      <div class="pc"><div class="im"><img src="../assets/photos/mug_white_green_window.jpg" style="object-position:60% 50%"></div><b>Morning Mug</b><div class="st"><i>★★★★★</i> 4.8 (96)</div><div class="p">$18</div></div>
+      <div class="pc"><div class="im"><img src="../assets/photos/mug_white_peach_fabric.jpg" style="object-position:35% 50%"></div><b>Classic Mug</b><div class="st"><i>★★★★★</i> 4.7 (143)</div><div class="p">$22</div></div>
+      <div class="pc"><div class="im"><img src="../assets/photos/mug_coffee_bedsheet_topdown.jpg" style="object-position:40% 50%"></div><b>Slow Morning Mug</b><div class="st"><i>★★★★★</i> 4.9 (61)</div><div class="p">$24</div></div>
+    </div>
+  </div>
+  <div class="swipe">Swipe <i>i:arroww</i></div>
+</section>
+
+<!-- 2 BY PRICE -->
+<section class="s lt" id="s2">
+  <div class="ring m" style="right:-70px;top:1060px;width:150px;height:150px;border-width:24px"></div>
+  <div class="ring g" style="left:-70px;top:700px;width:150px;height:150px;border-width:24px"></div>
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">02 / 06</div></div>
+  <div class="big">01</div><div class="lab">By price</div>
+  <div class="hd">Start with their budget. <em>One tap each.</em></div>
+  <div class="br" style="top:420px">
+    <div class="ub"><i style="background:#ff6b6b"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><div class="u">yourstore.com/gift-guide</div></div>
+    <div class="tabs" style="padding-top:24px"><div>Under $25</div><div class="on">Under $50</div><div>Under $100</div><div>Gift cards</div></div>
+    <div class="grid">
+      <div class="pc"><div class="im" style="height:310px"><img src="../assets/photos/mugs_pair_grey_studio.jpg"></div><b>Stoneware Mug Set</b><div class="st"><i>★★★★★</i> 4.8 (212)</div><div class="p">$34</div></div>
+      <div class="pc"><div class="im" style="height:310px"><img src="../assets/photos/serum_amber_in_hand_pink.jpg" style="object-position:50% 40%"></div><b>Face Serum</b><div class="st"><i>★★★★★</i> 4.6 (88)</div><div class="p">$42</div></div>
+      <div class="pc"><div class="im" style="height:310px"><img src="../assets/photos/mugs_stacked_grey_scene.jpg" style="object-position:50% 60%"></div><b>Stacking Cups</b><div class="st"><i>★★★★★</i> 4.7 (54)</div><div class="p">$46</div></div>
+    </div>
+  </div>
+  <div class="lc rule" style="top:1095px"><div class="ic">i:tagw</div><div><b>Under $25 · $50 · $100</b><span>Clear price tabs at the top.</span></div></div>
+  <div class="swipe">Swipe <i>i:arroww</i></div>
+</section>
+
+<!-- 3 BY PERSON -->
+<section class="s lt" id="s3">
+  <div class="ring m" style="left:-70px;top:640px;width:150px;height:150px;border-width:24px"></div>
+  <div class="ring g" style="right:-70px;top:1095px;width:160px;height:160px;border-width:26px"></div>
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">03 / 06</div></div>
+  <div class="big">02</div><div class="lab">By person</div>
+  <div class="hd">Then sort by <em>who it’s for.</em></div>
+  <div class="br" style="top:420px">
+    <div class="ub"><i style="background:#ff6b6b"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><div class="u">yourstore.com/gift-guide</div></div>
+    <div class="ttl" style="font-size:34px">Shop gifts for…</div>
+    <div class="who">
+      <div class="w"><div class="im" style="height:330px"><img src="../assets/photos/mug_coffee_bedsheet_topdown.jpg" style="object-position:40% 50%"></div><b>The coffee lover</b><span>From $18</span></div>
+      <div class="w"><div class="im" style="height:330px"><img src="../assets/photos/sneakers_white_walking_outdoor.jpg" style="object-position:55% 60%"></div><b>The walker</b><span>From $89</span></div>
+      <div class="w"><div class="im" style="height:330px"><img src="../assets/photos/serum_amber_in_hand_pink.jpg" style="object-position:50% 45%"></div><b>Self-care fans</b><span>From $42</span></div>
+      <div class="w"><div class="im" style="height:330px"><img src="../assets/photos/mugs_stacked_grey_scene.jpg" style="object-position:50% 55%"></div><b>The home</b><span>From $34</span></div>
+    </div>
+  </div>
+  <div class="lc rule" style="top:1080px"><div class="ic">i:user</div><div><b>Name the person</b><span>Not your product categories.</span></div></div>
+  <div class="swipe">Swipe <i>i:arroww</i></div>
+</section>
+
+<!-- 4 SHIPS-BY DATE -->
+<section class="s lt" id="s4">
+  <div class="ring m" style="right:-70px;top:300px;width:150px;height:150px;border-width:24px"></div>
+  <div class="ring g" style="left:-70px;top:1060px;width:150px;height:150px;border-width:24px"></div>
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">04 / 06</div></div>
+  <div class="big">03</div><div class="lab">Ships-by date</div>
+  <div class="hd">Say the last day to order. <em>Right at the top.</em></div>
+  <div class="br" style="top:420px">
+    <div class="ub"><i style="background:#ff6b6b"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><div class="u">yourstore.com/gift-guide</div></div>
+    <div class="ann">🎁 Order by <b>Dec 18</b> for Christmas delivery</div>
+    <div class="grid" style="grid-template-columns:repeat(2,1fr);padding-top:26px">
+      <div class="pc"><div class="im" style="height:330px"><img src="../assets/photos/mugs_pair_grey_studio.jpg"></div><b>Stoneware Mug Set · $34</b><div class="ship">✓ Arrives by Dec 22 if you order today</div></div>
+      <div class="pc"><div class="im" style="height:330px"><img src="../assets/photos/sneakers_white_walking_outdoor.jpg" style="object-position:55% 60%"></div><b>Walking Sneakers · $89</b><div class="ship">✓ Arrives by Dec 22 if you order today</div></div>
+    </div>
+  </div>
+  <div class="note" style="top:1040px">Example dates. Use your carrier’s real cutoff.</div>
+  <div class="lc rule" style="top:1095px"><div class="ic">i:clock</div><div><b>No guessing</b><span>Will it arrive in time? Say it.</span></div></div>
+  <div class="swipe">Swipe <i>i:arroww</i></div>
+</section>
+
+<!-- 5 GIFT CARDS -->
+<section class="s lt" id="s5">
+  <div class="ring m" style="left:-70px;top:700px;width:150px;height:150px;border-width:24px"></div>
+  <div class="ring g" style="right:-70px;top:1060px;width:170px;height:170px;border-width:26px"></div>
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">05 / 06</div></div>
+  <div class="big">04</div><div class="lab">Gift cards at the end</div>
+  <div class="hd">Still stuck? <em>End with a gift card.</em></div>
+  <div class="br" style="top:420px">
+    <div class="ub"><i style="background:#ff6b6b"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i><div class="u">yourstore.com/gift-guide</div></div>
+    <div class="ttl" style="font-size:40px;padding-top:34px">Not sure what they’d like?<small>Let them choose. Sent by email, no shipping.</small></div>
+    <div class="gc">
+      <div class="card" style="width:400px;height:300px"><b>NOVA</b><div class="v">$50</div><div class="g">Gift card</div></div>
+      <div style="flex:1">
+        <div style="font:700 17px Inter;color:#334155">Amount</div>
+        <div class="amts"><div>$25</div><div class="on">$50</div><div>$100</div></div>
+        <div class="fld">Send on<p>Dec 24 · 8:00 AM</p></div>
+        <div class="btn2">Add gift card</div>
+      </div>
+    </div>
+  </div>
+  <div class="lc rule" style="top:1095px"><div class="ic">i:mailw2</div><div><b>Perfect for late shoppers</b><span>Arrives in minutes, by email.</span></div></div>
+  <div class="swipe">Swipe <i>i:arroww</i></div>
+</section>
+
+<!-- 6 CTA -->
+<section class="s lt" id="s6">
+  <div class="top"><img src="../assets/logo_navy.png"><div class="num">06 / 06</div></div>
+  <div class="ring m" style="left:-90px;top:760px;width:190px;height:190px;border-width:28px"></div>
+  <div class="ring g" style="right:-60px;top:860px;width:200px;height:200px;border-width:30px"></div>
+  <div class="dots" style="left:60px;top:1010px"></div>
+  <div class="abs kick" style="left:0;right:0;top:190px;text-align:center">Want a gift guide that sells?</div>
+  <div class="abs" style="left:0;right:0;top:268px;display:flex;justify-content:center"><div class="slab" style="position:relative">Let’s talk</div></div>
+  <div class="arch"><div class="back"></div><div class="ph"><img src="../assets/woman.png"></div></div>
+  <div class="chipl" style="left:100px;top:600px"><span class="ck">i:check</span>By price</div>
+  <div class="chipl" style="left:740px;top:720px"><span class="ck">i:check</span>By person</div>
+  <div class="chipl" style="left:90px;top:880px"><span class="ck">i:check</span>Ships-by date</div>
+  <div class="chipl" style="left:720px;top:1000px"><span class="ck">i:check</span>Gift cards</div>
+  <div class="abs" style="left:0;right:0;top:1170px;text-align:center"><span class="cta-l">DM us “GROWTH” <span class="arrow">i:arrowm</span></span></div>
+  <div class="abs" style="left:0;right:0;top:1282px;text-align:center;font:700 28px 'Inter Display';color:#14254f">ecommwave.org</div>
+</section>
+<script>
+LICONS.gift=LI_('<rect x="3.5" y="8" width="17" height="4.5" rx="1"/><path d="M5 12.5v8h14v-8M12 8v12.5"/><path d="M12 8c-1.5-3.5-5.5-4-5.5-1.5S10 8 12 8zM12 8c1.5-3.5 5.5-4 5.5-1.5S14 8 12 8z"/>','#152a59',44);
+LICONS.tagw=LI_('<path d="M3.5 12.5V4.5h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.5"/>','#152a59',30);
+LICONS.user=LI_('<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/>','#152a59',30);
+LICONS.clock=LI_('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>','#152a59',30);
+LICONS.mailw2=LI_('<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 7l9 6 9-6"/>','#152a59',30);
+lightIcons();</script>
+</body></html>

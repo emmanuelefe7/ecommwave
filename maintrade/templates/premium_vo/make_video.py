@@ -142,9 +142,7 @@ def overlay_ui(c, t, a=1.0):
     col = (230, 225, 215, int(200 * a))
     ig_icon(d, W - 120, 150, 20, col)
     d.text((W - 120, 196), '@ANDYDEMAN59', font=sans(16), fill=col, anchor='mm')
-    # sparkle bottom-right
-    sx, sy, r = W - 110, H - 140, 22
-    d.polygon([(sx, sy - r), (sx + 5, sy - 5), (sx + r, sy), (sx + 5, sy + 5), (sx, sy + r), (sx - 5, sy + 5), (sx - r, sy), (sx - 5, sy - 5)], fill=(200, 196, 188, int(150 * a)))
+    # (no sparkle/star marks: they look like an AI-tool watermark)
 
 def to_img(arr): return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
 

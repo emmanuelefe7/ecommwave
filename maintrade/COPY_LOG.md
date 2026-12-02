@@ -9,3 +9,5 @@ Never reuse a hook, script line or caption opener listed here from the last 14 d
 2026-12-01 | 23:30 | I Dig Canada hoodie Antique Cherry Red | Swipe left on ordinary. | – | Swipe left on ordinary.
 2026-12-02 | 00:30 | I Dig Canada crewneck Sand (VO) | Stop scrolling. | Stop scrolling. This crewneck was built for the ones who dig deeper. The I Dig Canada crewneck, in sand. Clean, warm, and proud. Strong. Proud. Free. Get yours at maintrade apparel dot C A. | Stop scrolling. 👀
 2026-12-02 | 16:00 | I Dig Canada hoodie Forest Green (VO) | Stop scrolling. | (same structure as above) | Stop scrolling. 🌲
+2026-12-02 | 19:32 | I Dig Canada crewneck Sand (VO, clean repost) | (video script as 00:30) | – | The crewneck that wears its pride on its chest. 🍁
+2026-12-02 | 20:10 | I Dig Canada hoodie Forest Green (VO, clean repost) | (video script as 16:00) | – | Forest Green hits different on a cold site morning. 🌲

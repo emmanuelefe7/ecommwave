@@ -11,3 +11,15 @@ Never reuse a hook, script line or caption opener listed here from the last 14 d
 2026-12-02 | 16:00 | I Dig Canada hoodie Forest Green (VO) | Stop scrolling. | (same structure as above) | Stop scrolling. 🌲
 2026-12-02 | 19:32 | I Dig Canada crewneck Sand (VO, clean repost) | (video script as 00:30) | – | The crewneck that wears its pride on its chest. 🍁
 2026-12-02 | 20:10 | I Dig Canada hoodie Forest Green (VO, clean repost) | (video script as 16:00) | – | Forest Green hits different on a cold site morning. 🌲
+2026-12-02 | 13:00 | Leader Soft Shell Jacket Sport Red | Lead the crew. | – | Lead the crew. 🔴
+2026-12-02 | 18:00 | I Dig Canada long-sleeve 6 colours (video) | Which one are you? 01–06 | – | Which one are you? 01–06 👇
+2026-12-02 | 21:00 | I Dig Canada crewneck Heather Dark Green | Dig deep. | – | Dig deep. ⛏️
+2026-12-03 | 00:00 | Santa long-sleeve Blue Jean (AI person) | Santa's on the crew. | – | Santa's on the crew. 🎅
+2026-12-03 | 02:00 | Gift guide 5 products (video) | 5 gifts he'll actually wear. | – | 5 gifts he'll actually wear. 🎁
+2026-12-03 | 13:00 | Champion Powerblend Hoodie Silver Grey (front/back) | Merry on the front. Cheer on the back. | – | Merry on the front. Cheer on the back. 🎄
+2026-12-03 | 15:00 | I Dig Canada hoodie Irish Green (motion video) | OPERATORS ONLY. | Operators only. / Built for the crew that moves dirt. / The print: bulldozer · maple leaf · I Dig Canada / 4.8/5 average on Reviews.io / Quality guaranteed / Get yours | Operators only. (Okay — everyone can wear it.) 🚜
+2026-12-03 | 17:00 | Lake Ontario Crewneck Sapphire | Lake Ontario, worn well. | – | Who's repping Lake Ontario this winter? 🙋
+2026-12-03 | 19:00 | Santa Excavator long-sleeve Charcoal (UGC video, AI person) | when the crew says "ugly sweater day"... | ...and you show up in this instead / Santa. In shades. On an excavator. / ships within 2 business days, tracked / link in bio | Ugly sweater day? Bring the excavator Santa instead. 🎅
+2026-12-03 | 21:00 | I Dig Canada women's V-neck Cardinal (AI person) | She runs the site, too. | – | Tradeswomen, this one's yours. 🍁
+2026-12-03 | 23:00 | Team 365 Zone Performance Tee (red truck) Sport Dark Navy (luxury video) | Some traditions ride home in the back of a red truck. | A gift that ships within 2 business days, tracked. / Order yours | The red truck brings the tree home. 🎄
+2026-12-04 | 01:00 | Gift card: Beanie Black, Lake Ontario Tee Gold, Dad Hat Khaki, Foam Trucker White/Black | Under $35. Over-delivers. | – | Four stocking stuffers, all under $35. 🧦

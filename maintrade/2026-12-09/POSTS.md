@@ -7,3 +7,6 @@ Windsor.ai (last 14 days): nothing has published on Instagram or the Facebook Pa
 - Best Reels: "Swipe left on ordinary" Antique Cherry Red hoodie 199, "Stop scrolling" Sand crewneck 106, "Made for the ones who build this country" 115.
 - Instagram images: 1–2 reach each. Facebook: only one post above 10 reach ("POV: 6am site start" Reel, 142).
 - Instagram daily reach: 431 on Dec 2, then 0–2 a day since Dec 5. New-follower data: none.
+
+## Premium VO Reel (Mon/Wed/Fri task) — not made
+Metricool connector still "connect_incomplete" (not connected, no tools in session), so the Reel could not be scheduled. No ElevenLabs voice/music credits were spent and nothing was added to COPY_LOG.md, so no hook or product was used up.

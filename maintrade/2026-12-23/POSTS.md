@@ -11,3 +11,6 @@ Windsor.ai (Dec 9–22):
 - Instagram: 0 posts in the window; profile reach 0–2 a day, 0 every day since Dec 16. Followers: 3.
 - Facebook Page: 0 posts in the window.
 - No posts, so no comments to reply to.
+
+## Premium VO Reel (Mon/Wed/Fri task, 17:00 slot) — not made
+Re-checked at 11:18 run time: Metricool connector still "disconnected" (connected: false), and no Metricool tools appeared after a tool refresh, so the Reel could not be scheduled. maintradeapparel.ca is also still refused (HTTP 403) by this environment's network allowlist, so the store's products, prices and photos could not be fetched from the shell. No ElevenLabs voice/music credits were spent and nothing was added to COPY_LOG.md (no hook or product+colour used up).

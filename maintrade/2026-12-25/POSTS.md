@@ -11,3 +11,6 @@ Windsor.ai (Dec 11–24):
 - Instagram: 0 posts in the window; profile reach 0–1 a day (0 on Dec 16–23, 1 on Dec 24). Followers: 3.
 - Facebook Page: 0 posts in the window.
 - No posts, so no comments to reply to.
+
+## Premium VO Reel (Mon/Wed/Fri task, 17:00 slot) — not made
+Re-checked at the 11:18 run: the Metricool connector is still "disconnected" (connected: false) and no Metricool tools were in this run, so the Reel could not be scheduled. maintradeapparel.ca is still refused (HTTP 403) by this environment's network allowlist, and a WebFetch of products.json timed out waiting for permission. No ElevenLabs voice or music credits were spent and nothing was added to COPY_LOG.md, so no hook or product+colour was used up. This is the 5th Mon/Wed/Fri Reel in a row that was not made (Dec 16, 21, 23, 25 and earlier).

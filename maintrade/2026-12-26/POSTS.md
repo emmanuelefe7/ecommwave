@@ -11,3 +11,4 @@ Blocked (same as Dec 16–25):
 Windsor.ai (last 14 days incl. today):
 - Instagram: 0 posts in the window.
 - No posts, so no comments to reply to.
+- Facebook Page: 2 items, both created Dec 25 ~22:06 UTC with no caption text, 0 reach, 0 reactions, 0 comments, 0 link clicks (not made by this task).

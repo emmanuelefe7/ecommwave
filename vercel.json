@@ -1,0 +1,59 @@
+{
+ "framework": null,
+ "buildCommand": "",
+ "installCommand": "",
+ "outputDirectory": ".",
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/team",
+   "destination": "/about",
+   "permanent": false
+  },
+  {
+   "source": "/insights",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/insights/:p*",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/work/:p+",
+   "destination": "/work",
+   "permanent": false
+  },
+  {
+   "source": "/services/:p+",
+   "destination": "/services",
+   "permanent": false
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(film|fonts|img)/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=604800"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ]
+}
